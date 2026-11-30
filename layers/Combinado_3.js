@@ -440813,7 +440813,7 @@ var json_Combinado_3 = {
     "Manzana": "15",
     "Lote": "3",
     "Superficie": "360,00",
-    "Estado": "Libre",
+    "Estado": "Vendido",
     "Cuota": "300.000 Gs.",
     "Total": "39.000.000 Gs.",
     "Descuento": "50%",
