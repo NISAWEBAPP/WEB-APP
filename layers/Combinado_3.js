@@ -420694,10 +420694,10 @@ var json_Combinado_3 = {
     "Lote": "8",
     "Superficie": "360",
     "Estado": "Vendido",
-    "Cuota": "950.000 Gs.",
-    "Total": "123.500.000 Gs.",
+    "Cuota": "1.000.000 Gs.",
+    "Total": "130.000.000 Gs.",
     "Descuento": "50%",
-    "Contado": "61.750.000 Gs."
+    "Contado": "65.000.000 Gs."
    },
    "geometry": {
     "type": "Polygon",
