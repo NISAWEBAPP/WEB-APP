@@ -152161,7 +152161,7 @@ var json_Combinado_3 = {
     "Manzana": "10",
     "Lote": "11",
     "Superficie": "",
-    "Estado": "Vendido",
+    "Estado": "Cancelado",
     "Cuota": "700.000 Gs.",
     "Total": "91.000.000 Gs.",
     "Descuento": "50%",
