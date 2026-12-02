@@ -238946,7 +238946,7 @@ var json_Combinado_3 = {
     "Lote": "3",
     "Superficie": "361",
     "Lados": null,
-    "Estado": "Libre (R)",
+    "Estado": "Bloqueo por falta firma de contrato",
     "Cuota": "350.000 Gs.",
     "Total": "45.500.000 Gs.",
     "Descuento": "50%",
