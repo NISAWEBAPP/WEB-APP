@@ -1,0 +1,2 @@
+Guarda aqui los archivos .json que te pase Gemini (ej: 111_loteo_paquete.json)
+y luego haz doble clic en actualizar_mapa.bat.
