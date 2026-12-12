@@ -1577,77 +1577,95 @@ function renderFreeLotsModalList() {
         return;
     }
 
+    function fmtNum(num) {
+        return num.toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+    }
+
+    var table = document.createElement('table');
+    table.className = 'flm-table';
+    table.innerHTML =
+        '<thead>' +
+            '<tr>' +
+                '<th>Mz / Lote</th>' +
+                '<th class="num-col">Sup.</th>' +
+                '<th class="num-col">Cuota (Gs.)</th>' +
+                '<th class="num-col">Contado (Gs.)</th>' +
+                '<th class="num-col">Total (Gs.)</th>' +
+                '<th class="act-col">Acciones</th>' +
+            '</tr>' +
+        '</thead>';
+
+    var tbody = document.createElement('tbody');
+
     lots.forEach(function(lf) {
         var idVal = lf.get('ID') != null ? String(lf.get('ID')).trim() : '-';
         var mzVal = lf.get('Manzana') != null ? String(lf.get('Manzana')).trim() : '-';
         var ltVal = lf.get('Lote') != null ? String(lf.get('Lote')).trim() : '-';
-        var estadoVal = lf.get('Estado') != null ? String(lf.get('Estado')).trim() : 'Libre';
         var areaObj = getOrComputeLotArea(lf);
-        var cuotaRaw = lf.get('Cuota') != null ? String(lf.get('Cuota')).trim() : '-';
-        var contadoRaw = lf.get('Contado') != null ? String(lf.get('Contado')).trim() : '-';
-        var totalRaw = lf.get('Total') != null ? String(lf.get('Total')).trim() : '-';
+
+        var cuotaNum = parseGuaranies(lf.get('Cuota'));
+        var contadoNum = parseGuaranies(lf.get('Contado'));
+        var totalNum = parseGuaranies(lf.get('Total'));
         var descRaw = lf.get('Descuento') != null ? String(lf.get('Descuento')).trim() : '';
 
-        var cuotaNum = parseGuaranies(cuotaRaw);
-        var contadoNum = parseGuaranies(contadoRaw);
-        var totalNum = parseGuaranies(totalRaw);
-
-        var cuotaDisplay = (cuotaNum && cuotaNum >= 50000) ? formatGuaranies(cuotaNum) : 'Consultar';
-        var contadoDisplay = (contadoNum && contadoNum >= 1000000) ? formatGuaranies(contadoNum) : 'Consultar';
-        var totalDisplay = (totalNum && totalNum >= 1000000) ? formatGuaranies(totalNum) : '-';
-
-        var dims = getLotSideDimensionsArray(lf);
-        var waUrl = buildWhatsAppUrlForLot(lf, fracName, dims);
-
-        var card = document.createElement('div');
-        card.className = 'flm-lot-card';
-
-        var dimsLine = dims.length > 0
-            ? '<div class="flm-lot-dims"><strong>Medidas (' + dims.length + ' lados):</strong> ' + dims.join(' &times; ') + (totalDisplay !== '-' ? ' &middot; <strong>Total:</strong> ' + totalDisplay : '') + '</div>'
+        var cuotaDisplay = (cuotaNum && cuotaNum >= 50000) ? fmtNum(cuotaNum) : '-';
+        var contadoDisplay = (contadoNum && contadoNum >= 1000000) ? fmtNum(contadoNum) : '-';
+        var totalDisplay = (totalNum && totalNum >= 1000000) ? fmtNum(totalNum) : '-';
+        var descTag = (descRaw && descRaw !== '0%' && descRaw !== '0' && descRaw !== '')
+            ? '<span class="flm-desc-tag">-' + descRaw + '</span>'
             : '';
 
-        var descTag = (descRaw && descRaw !== '0%' && descRaw !== '') ? ' (-' + descRaw + ')' : '';
+        // Pasamos [] en dimensiones para no calcular lados y mantener la carga instantánea
+        var waUrl = buildWhatsAppUrlForLot(lf, fracName, []);
 
-        card.innerHTML =
-            '<div class="flm-lot-header">' +
-                '<div>' +
-                    '<h4 class="flm-lot-title">Manzana ' + mzVal + ' &bull; Lote ' + ltVal + '</h4>' +
-                    '<span class="flm-lot-id">Código ID: ' + idVal + '</span>' +
+        var tr = document.createElement('tr');
+        tr.innerHTML =
+            '<td>' +
+                '<div class="flm-cell-lot">' +
+                    '<span class="flm-cell-mzlote">M' + mzVal + ' &middot; L' + ltVal + '</span>' +
+                    '<span class="flm-cell-id">' + idVal + '</span>' +
                 '</div>' +
-                '<span class="lot-status-badge status-disponible">' + estadoVal + '</span>' +
-            '</div>' +
-            '<div class="flm-lot-specs">' +
-                '<div class="flm-spec-item">' +
-                    '<span class="flm-spec-label">Superficie</span>' +
-                    '<span class="flm-spec-val">' + areaObj.text + '</span>' +
+            '</td>' +
+            '<td class="num-col">' + areaObj.text + '</td>' +
+            '<td class="num-col flm-cell-cuota">' + cuotaDisplay + '</td>' +
+            '<td class="num-col flm-cell-contado">' + contadoDisplay + descTag + '</td>' +
+            '<td class="num-col flm-cell-total">' + totalDisplay + '</td>' +
+            '<td class="act-col">' +
+                '<div class="flm-row-actions">' +
+                    '<button type="button" class="flm-icon-btn flm-btn-locate" title="Ubicar en el mapa">📍</button>' +
+                    '<a href="' + waUrl + '" target="_blank" rel="noopener noreferrer" class="flm-icon-btn flm-btn-wa" title="Consultar por WhatsApp">💬</a>' +
                 '</div>' +
-                '<div class="flm-spec-item">' +
-                    '<span class="flm-spec-label">Cuota Mensual</span>' +
-                    '<span class="flm-spec-val highlight-price">' + cuotaDisplay + '</span>' +
-                '</div>' +
-                '<div class="flm-spec-item">' +
-                    '<span class="flm-spec-label">Contado' + descTag + '</span>' +
-                    '<span class="flm-spec-val highlight-price">' + contadoDisplay + '</span>' +
-                '</div>' +
-            '</div>' +
-            dimsLine +
-            '<div class="flm-lot-actions">' +
-                '<button type="button" class="flm-btn-locate">📍 Ubicar en mapa</button>' +
-                '<a href="' + waUrl + '" target="_blank" rel="noopener noreferrer" class="flm-btn-wa">💬 Consultar</a>' +
-            '</div>';
+            '</td>';
 
-        var btnLocate = card.querySelector('.flm-btn-locate');
+        function locateLot() {
+            var modal = document.getElementById('free-lots-modal');
+            if (modal) modal.classList.add('hidden');
+            showActiveFractionBannerByCode(activeModalFractionCode, fracName);
+            selectAndFocusLotFeature(lf);
+        }
+
+        tr.addEventListener('click', locateLot);
+
+        var btnLocate = tr.querySelector('.flm-btn-locate');
         if (btnLocate) {
-            btnLocate.addEventListener('click', function() {
-                var modal = document.getElementById('free-lots-modal');
-                if (modal) modal.classList.add('hidden');
-                showActiveFractionBannerByCode(activeModalFractionCode, fracName);
-                selectAndFocusLotFeature(lf);
+            btnLocate.addEventListener('click', function(e) {
+                e.stopPropagation();
+                locateLot();
             });
         }
 
-        listEl.appendChild(card);
+        var btnWa = tr.querySelector('.flm-btn-wa');
+        if (btnWa) {
+            btnWa.addEventListener('click', function(e) {
+                e.stopPropagation();
+            });
+        }
+
+        tbody.appendChild(tr);
     });
+
+    table.appendChild(tbody);
+    listEl.appendChild(table);
 }
 
 // Eventos del modal de lotes libres y banner activo

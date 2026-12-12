@@ -1391,16 +1391,16 @@ html, body {
 }
 
 /* ==========================================================================
-   10. MODAL / PANEL DE LISTADO DETALLADO DE LOTES LIBRES DE LA FRACCIÓN
+   10. MODAL / PANEL DE LISTADO EN FILAS (VISTA COMPACTA PARA VENDEDORES)
    ========================================================================== */
 .free-lots-modal {
     position: fixed;
     top: 72px;
     left: 50%;
     transform: translateX(-50%);
-    width: calc(100% - 24px);
-    max-width: 480px;
-    max-height: 76vh;
+    width: calc(100% - 20px);
+    max-width: 720px;
+    max-height: 80vh;
     background: var(--surface-solid);
     border-radius: var(--radius-lg);
     box-shadow: 0 14px 38px rgba(0, 0, 0, 0.25);
@@ -1419,10 +1419,10 @@ html, body {
 .flm-header {
     background: var(--primary-color);
     color: #ffffff;
-    padding: 12px 16px;
+    padding: 10px 14px;
     display: flex;
     flex-direction: column;
-    gap: 4px;
+    gap: 3px;
 }
 
 .flm-header-top {
@@ -1461,7 +1461,7 @@ html, body {
 
 .flm-fraction-title {
     margin: 2px 0 0 0;
-    font-size: 15.5px;
+    font-size: 15px;
     font-weight: 700;
     line-height: 1.25;
 }
@@ -1474,7 +1474,7 @@ html, body {
 }
 
 .flm-controls {
-    padding: 10px 14px;
+    padding: 8px 12px;
     background: #F9FAFB;
     border-bottom: 1px solid #E5E7EB;
 }
@@ -1487,9 +1487,9 @@ html, body {
 
 .flm-select {
     width: 100%;
-    height: 36px;
+    height: 34px;
     padding: 0 9px;
-    border-radius: 9px;
+    border-radius: 8px;
     border: 1px solid #D1D5DB;
     background: #ffffff;
     font-size: 12.5px;
@@ -1501,7 +1501,7 @@ html, body {
 }
 
 .flm-summary-bar {
-    padding: 7px 14px;
+    padding: 6px 12px;
     background: var(--primary-light);
     color: var(--primary-dark);
     font-size: 12px;
@@ -1512,138 +1512,166 @@ html, body {
     border-bottom: 1px solid rgba(46, 90, 39, 0.12);
 }
 
+/* Contenedor con scroll vertical y horizontal para la tabla */
 .flm-lots-list {
-    overflow-y: auto;
-    max-height: 52vh;
-    padding: 10px 12px;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    background: #F3F4F6;
-}
-
-.flm-lot-card {
+    overflow: auto;
+    max-height: 58vh;
+    padding: 0;
     background: #ffffff;
-    border-radius: 12px;
-    padding: 12px 14px;
-    border: 1px solid #E5E7EB;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+    display: block;
+}
+
+.flm-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12.5px;
+    font-variant-numeric: tabular-nums;
+}
+
+.flm-table thead th {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    background: #F3F4F6;
+    color: #374151;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.2px;
+    padding: 8px 8px;
+    text-align: left;
+    border-bottom: 1px solid #D1D5DB;
+    white-space: nowrap;
+}
+
+.flm-table thead th.num-col,
+.flm-table tbody td.num-col {
+    text-align: right;
+}
+
+.flm-table thead th.act-col,
+.flm-table tbody td.act-col {
+    text-align: center;
+}
+
+.flm-table tbody tr {
+    border-bottom: 1px solid #EEF0F4;
+    cursor: pointer;
+    transition: background-color 0.12s ease;
+}
+
+.flm-table tbody tr:nth-child(even) {
+    background-color: #F9FAFB;
+}
+
+.flm-table tbody tr:hover {
+    background-color: var(--primary-light);
+}
+
+.flm-table tbody td {
+    padding: 7px 8px;
+    vertical-align: middle;
+    white-space: nowrap;
+    color: var(--text-main);
+}
+
+.flm-cell-lot {
     display: flex;
     flex-direction: column;
-    gap: 8px;
-    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    line-height: 1.2;
 }
 
-.flm-lot-card:hover {
-    border-color: var(--primary-color);
-    box-shadow: 0 4px 12px rgba(46, 90, 39, 0.12);
-}
-
-.flm-lot-header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 8px;
-}
-
-.flm-lot-title {
-    font-size: 14.5px;
+.flm-cell-mzlote {
     font-weight: 700;
     color: var(--text-main);
-    margin: 0;
+    font-size: 12.5px;
 }
 
-.flm-lot-id {
-    font-size: 11.5px;
+.flm-cell-id {
+    font-size: 10.5px;
     color: var(--text-muted);
     font-weight: 500;
 }
 
-.flm-lot-specs {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 6px;
-    background: #F9FAFB;
-    padding: 8px 10px;
-    border-radius: 9px;
-    border: 1px solid #F3F4F6;
-}
-
-.flm-spec-item {
-    display: flex;
-    flex-direction: column;
-}
-
-.flm-spec-label {
-    font-size: 10px;
+.flm-cell-cuota {
     font-weight: 700;
-    text-transform: uppercase;
-    color: var(--text-muted);
-}
-
-.flm-spec-val {
-    font-size: 13px;
-    font-weight: 700;
-    color: var(--text-main);
-    margin-top: 1px;
-}
-
-.flm-spec-val.highlight-price {
     color: var(--primary-dark);
 }
 
-.flm-lot-dims {
-    font-size: 11.5px;
+.flm-cell-contado {
+    font-weight: 600;
+    color: #1F2937;
+}
+
+.flm-desc-tag {
+    display: inline-block;
+    margin-left: 3px;
+    padding: 1px 4px;
+    border-radius: 4px;
+    background: #DCFCE7;
+    color: #166534;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.flm-cell-total {
     color: #4B5563;
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    flex-wrap: wrap;
+    font-weight: 500;
 }
 
-.flm-lot-actions {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 8px;
-    margin-top: 2px;
-}
-
-.flm-btn-locate {
+.flm-row-actions {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 6px;
-    padding: 8px 10px;
-    border-radius: 9px;
-    border: 1px solid var(--primary-color);
-    background: var(--primary-light);
-    color: var(--primary-dark);
-    font-size: 12.5px;
-    font-weight: 700;
-    cursor: pointer;
-    transition: all 0.15s ease;
+    gap: 5px;
 }
 
-.flm-btn-locate:hover,
-.flm-btn-locate:active {
+.flm-icon-btn {
+    width: 28px;
+    height: 28px;
+    border-radius: 7px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    text-decoration: none !important;
+    cursor: pointer;
+    transition: transform 0.12s ease, background-color 0.15s ease;
+}
+
+.flm-icon-btn:active {
+    transform: scale(0.92);
+}
+
+.flm-btn-locate {
+    border: 1px solid rgba(46, 90, 39, 0.35);
+    background: var(--primary-light);
+    color: var(--primary-dark);
+}
+
+.flm-btn-locate:hover {
     background: var(--primary-color);
     color: #ffffff;
 }
 
 .flm-btn-wa {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 6px;
-    padding: 8px 10px;
-    border-radius: 9px;
     border: none;
     background: #16A34A;
     color: #ffffff !important;
-    font-size: 12.5px;
-    font-weight: 700;
-    text-decoration: none !important;
-    cursor: pointer;
+}
+
+.flm-btn-wa:hover {
+    background: #15803D;
+}
+
+@media (max-width: 600px) {
+    .flm-table {
+        font-size: 11.5px;
+    }
+    .flm-table thead th,
+    .flm-table tbody td {
+        padding: 6px 6px;
+    }
 }
 
 /* Botón secundario en la ficha individual del lote para ver todos los libres de esa fracción */
