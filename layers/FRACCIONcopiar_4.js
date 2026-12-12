@@ -1175,6 +1175,16 @@ var json_FRACCIONcopiar_4 = {
         coordinates: [-57.01858304920913, -25.37100354482753],
       },
     },
-
-     ],
+    {
+      type: "Feature",
+      properties: {
+        FRACCION: "111",
+        "FRACCIONES_Código - Nombre de Fracción": "111- VILLA CAMILA",
+      },
+      geometry: {
+        type: "Point",
+        coordinates: [-56.43244273506333, -24.24880686089523],
+      },
+    },
+    ],
 };

@@ -35,5 +35,13 @@ var json_NOMBREFRACCION_6 = {
         coordinates: [-57.019064630439139, -25.368368686574261],
       },
     },
+    {
+      type: "Feature",
+      properties: { NAME: "111- VILLA CAMILA" },
+      geometry: {
+        type: "Point",
+        coordinates: [-56.43244273506333, -24.24880686089523],
+      },
+    },
   ],
 };

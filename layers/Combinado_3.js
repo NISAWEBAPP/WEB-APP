@@ -576365,6 +576365,7699 @@ var json_Combinado_3 = {
      ]
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-1-1",
+    "Manzana": "1",
+    "Lote": "1",
+    "Superficie": "360,00",
+    "Lados": "11.98m x 30.02m x 11.99m x 29.94m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.42723205989617,
+        -24.24934750120855
+       ],
+       [
+        -56.4272399988096,
+        -24.2492395072398
+       ],
+       [
+        -56.42753490599758,
+        -24.24925919551409
+       ],
+       [
+        -56.42752621674111,
+        -24.24936718667577
+       ],
+       [
+        -56.42723205989617,
+        -24.24934750120855
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-1-2",
+    "Manzana": "1",
+    "Lote": "2",
+    "Superficie": "360,00",
+    "Lados": "11.98m x 30.01m x 12.07m x 29.94m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.42752621674111,
+        -24.24936718667577
+       ],
+       [
+        -56.42751827805871,
+        -24.24947518066201
+       ],
+       [
+        -56.42722336761857,
+        -24.24945618038659
+       ],
+       [
+        -56.42723205989617,
+        -24.24934750120855
+       ],
+       [
+        -56.42752621674111,
+        -24.24936718667577
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-1-3",
+    "Manzana": "1",
+    "Lote": "3",
+    "Superficie": "480,00",
+    "Lados": "20.01m x 23.97m x 20.01m x 23.97m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.427731510847,
+        -24.24927232071362
+       ],
+       [
+        -56.42753490599758,
+        -24.24925919551409
+       ],
+       [
+        -56.42751827805871,
+        -24.24947518066201
+       ],
+       [
+        -56.42771488323748,
+        -24.24948830588881
+       ],
+       [
+        -56.427731510847,
+        -24.24927232071362
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-1-4",
+    "Manzana": "1",
+    "Lote": "4",
+    "Superficie": "468,00",
+    "Lados": "11.99m x 38.94m x 11.99m x 39.02m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.427731510847,
+        -24.24927232071362
+       ],
+       [
+        -56.42784932310983,
+        -24.24928033275467
+       ],
+       [
+        -56.42782164745342,
+        -24.24963113420419
+       ],
+       [
+        -56.42770383211455,
+        -24.24962381017591
+       ],
+       [
+        -56.427731510847,
+        -24.24927232071362
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-2-1",
+    "Manzana": "2",
+    "Lote": "1",
+    "Superficie": "540,00",
+    "Lados": "11.99m x 44.98m x 11.99m x 45.05m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.42777499462722,
+        -24.24872273224118
+       ],
+       [
+        -56.42789280638805,
+        -24.24873074423975
+       ],
+       [
+        -56.42786040985209,
+        -24.24913588392873
+       ],
+       [
+        -56.42774259496591,
+        -24.24912855993847
+       ],
+       [
+        -56.42777499462722,
+        -24.24872273224118
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-3-1",
+    "Manzana": "3",
+    "Lote": "1",
+    "Superficie": "360,00",
+    "Lados": "29.93m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.42801166527871,
+        -24.24922727579898
+       ],
+       [
+        -56.42803301066432,
+        -24.24895764040452
+       ],
+       [
+        -56.4281508254149,
+        -24.24896496416743
+       ],
+       [
+        -56.42812947752247,
+        -24.24923528762268
+       ],
+       [
+        -56.42801166527871,
+        -24.24922727579898
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-3-2",
+    "Manzana": "3",
+    "Lote": "2",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.42812947752247,
+        -24.24923528762268
+       ],
+       [
+        -56.4281508254149,
+        -24.24896496416743
+       ],
+       [
+        -56.42826863742849,
+        -24.24897297587932
+       ],
+       [
+        -56.428247289783,
+        -24.24924329935543
+       ],
+       [
+        -56.42812947752247,
+        -24.24923528762268
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-3-3",
+    "Manzana": "3",
+    "Lote": "3",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.428247289783,
+        -24.24924329935543
+       ],
+       [
+        -56.42826863742849,
+        -24.24897297587932
+       ],
+       [
+        -56.42838644945888,
+        -24.24898098750025
+       ],
+       [
+        -56.4283651020603,
+        -24.24925131099722
+       ],
+       [
+        -56.428247289783,
+        -24.24924329935543
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-3-4",
+    "Manzana": "3",
+    "Lote": "4",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 29.93m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.4283651020603,
+        -24.24925131099722
+       ],
+       [
+        -56.42838644945888,
+        -24.24898098750025
+       ],
+       [
+        -56.42850426150602,
+        -24.24898899903021
+       ],
+       [
+        -56.42848291710573,
+        -24.24925863450808
+       ],
+       [
+        -56.4283651020603,
+        -24.24925131099722
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-3-5",
+    "Manzana": "3",
+    "Lote": "5",
+    "Superficie": "360,00",
+    "Lados": "29.93m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.42848291710573,
+        -24.24925863450808
+       ],
+       [
+        -56.42850426150602,
+        -24.24898899903021
+       ],
+       [
+        -56.42862207632051,
+        -24.24899632242921
+       ],
+       [
+        -56.42860072941593,
+        -24.24926664596791
+       ],
+       [
+        -56.42848291710573,
+        -24.24925863450808
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-3-6",
+    "Manzana": "3",
+    "Lote": "6",
+    "Superficie": "360,00",
+    "Lados": "11.99m x 30.02m x 11.99m x 30.02m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.42863076462093,
+        -24.248888331182
+       ],
+       [
+        -56.42862207632051,
+        -24.24899632242921
+       ],
+       [
+        -56.4283271695237,
+        -24.24897663626976
+       ],
+       [
+        -56.42833585807105,
+        -24.24886864504374
+       ],
+       [
+        -56.42863076462093,
+        -24.248888331182
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-3-7",
+    "Manzana": "3",
+    "Lote": "7",
+    "Superficie": "360,00",
+    "Lados": "11.99m x 30.02m x 11.99m x 30.02m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.42863945290468,
+        -24.24878033993251
+       ],
+       [
+        -56.42863076462093,
+        -24.248888331182
+       ],
+       [
+        -56.42833585807105,
+        -24.24886864504374
+       ],
+       [
+        -56.42834454660172,
+        -24.24876065381541
+       ],
+       [
+        -56.42863945290468,
+        -24.24878033993251
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-3-8",
+    "Manzana": "3",
+    "Lote": "8",
+    "Superficie": "360,00",
+    "Lados": "11.99m x 30.01m x 12.07m x 30.02m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.42834454660172,
+        -24.24876065381541
+       ],
+       [
+        -56.42833585807105,
+        -24.24886864504374
+       ],
+       [
+        -56.42804094887088,
+        -24.24884964637542
+       ],
+       [
+        -56.42804964040215,
+        -24.24874096712832
+       ],
+       [
+        -56.42834454660172,
+        -24.24876065381541
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-3-9",
+    "Manzana": "3",
+    "Lote": "9",
+    "Superficie": "360,00",
+    "Lados": "11.99m x 29.94m x 11.98m x 30.01m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.42833585807105,
+        -24.24886864504374
+       ],
+       [
+        -56.4283271695237,
+        -24.24897663626976
+       ],
+       [
+        -56.42803301066432,
+        -24.24895764040452
+       ],
+       [
+        -56.42804094887088,
+        -24.24884964637542
+       ],
+       [
+        -56.42833585807105,
+        -24.24886864504374
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-4-1",
+    "Manzana": "4",
+    "Lote": "1",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 29.93m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.42797923040036,
+        -24.24964204804985
+       ],
+       [
+        -56.42800057869683,
+        -24.24937172463725
+       ],
+       [
+        -56.42811839107256,
+        -24.24937973647185
+       ],
+       [
+        -56.42809704577652,
+        -24.24964937186544
+       ],
+       [
+        -56.42797923040036,
+        -24.24964204804985
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-4-2",
+    "Manzana": "4",
+    "Lote": "2",
+    "Superficie": "360,00",
+    "Lados": "29.93m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.42809704577652,
+        -24.24964937186544
+       ],
+       [
+        -56.42811839107256,
+        -24.24937973647185
+       ],
+       [
+        -56.42823620621777,
+        -24.24938706017557
+       ],
+       [
+        -56.42821485841532,
+        -24.24965738362993
+       ],
+       [
+        -56.42809704577652,
+        -24.24964937186544
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-4-3",
+    "Manzana": "4",
+    "Lote": "3",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.42821485841532,
+        -24.24965738362993
+       ],
+       [
+        -56.42823620621777,
+        -24.24938706017557
+       ],
+       [
+        -56.42835401862641,
+        -24.24939507182824
+       ],
+       [
+        -56.42833267107089,
+        -24.24966539530346
+       ],
+       [
+        -56.42821485841532,
+        -24.24965738362993
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-4-4",
+    "Manzana": "4",
+    "Lote": "4",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.42833267107089,
+        -24.24966539530346
+       ],
+       [
+        -56.42835401862641,
+        -24.24939507182824
+       ],
+       [
+        -56.42847183105182,
+        -24.24940308338995
+       ],
+       [
+        -56.42845048374323,
+        -24.24967340688602
+       ],
+       [
+        -56.42833267107089,
+        -24.24966539530346
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-4-5",
+    "Manzana": "4",
+    "Lote": "5",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 29.93m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.42845048374323,
+        -24.24967340688602
+       ],
+       [
+        -56.42847183105182,
+        -24.24940308338995
+       ],
+       [
+        -56.428589643494,
+        -24.24941109486069
+       ],
+       [
+        -56.4285682991833,
+        -24.24968073033769
+       ],
+       [
+        -56.42845048374323,
+        -24.24967340688602
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-4-6",
+    "Manzana": "4",
+    "Lote": "6",
+    "Superficie": "480,00",
+    "Lados": "16.04m x 29.93m x 16.04m x 30.01m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.4287258822721,
+        -24.24969164341223
+       ],
+       [
+        -56.4285682991833,
+        -24.24968073033769
+       ],
+       [
+        -56.428589643494,
+        -24.24941109486069
+       ],
+       [
+        -56.42874722900336,
+        -24.24942131986738
+       ],
+       [
+        -56.4287258822721,
+        -24.24969164341223
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-4-7",
+    "Manzana": "4",
+    "Lote": "7",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 29.93m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.4287258822721,
+        -24.24969164341223
+       ],
+       [
+        -56.42874722900336,
+        -24.24942131986738
+       ],
+       [
+        -56.42886504148428,
+        -24.24942933112547
+       ],
+       [
+        -56.42884369774944,
+        -24.24969896665122
+       ],
+       [
+        -56.4287258822721,
+        -24.24969164341223
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-4-8",
+    "Manzana": "4",
+    "Lote": "8",
+    "Superficie": "360,00",
+    "Lados": "29.93m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.42884369774944,
+        -24.24969896665122
+       ],
+       [
+        -56.42886504148428,
+        -24.24942933112547
+       ],
+       [
+        -56.42898285673066,
+        -24.24943665425259
+       ],
+       [
+        -56.42896151049342,
+        -24.24970697783919
+       ],
+       [
+        -56.42884369774944,
+        -24.24969896665122
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-4-9",
+    "Manzana": "4",
+    "Lote": "9",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.42896151049342,
+        -24.24970697783919
+       ],
+       [
+        -56.42898285673066,
+        -24.24943665425259
+       ],
+       [
+        -56.42910066924448,
+        -24.24944466532875
+       ],
+       [
+        -56.42907932325419,
+        -24.24971498893619
+       ],
+       [
+        -56.42896151049342,
+        -24.24970697783919
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-4-10",
+    "Manzana": "4",
+    "Lote": "10",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.42907932325419,
+        -24.24971498893619
+       ],
+       [
+        -56.42910066924448,
+        -24.24944466532875
+       ],
+       [
+        -56.42921848177507,
+        -24.24945267631394
+       ],
+       [
+        -56.42919713603171,
+        -24.24972299994222
+       ],
+       [
+        -56.42907932325419,
+        -24.24971498893619
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-4-11",
+    "Manzana": "4",
+    "Lote": "11",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.42919713603171,
+        -24.24972299994222
+       ],
+       [
+        -56.42921848177507,
+        -24.24945267631394
+       ],
+       [
+        -56.42933629706923,
+        -24.24945999916811
+       ],
+       [
+        -56.42931495157295,
+        -24.24973032281728
+       ],
+       [
+        -56.42919713603171,
+        -24.24972299994222
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-5-1",
+    "Manzana": "5",
+    "Lote": "1",
+    "Superficie": "360,00",
+    "Lados": "29.93m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.42875831474871,
+        -24.24927687096002
+       ],
+       [
+        -56.42877965857316,
+        -24.24900723543343
+       ],
+       [
+        -56.4288974734249,
+        -24.24901455861974
+       ],
+       [
+        -56.42887612709765,
+        -24.24928488220722
+       ],
+       [
+        -56.42875831474871,
+        -24.24927687096002
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-5-2",
+    "Manzana": "5",
+    "Lote": "2",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.42887612709765,
+        -24.24928488220722
+       ],
+       [
+        -56.4288974734249,
+        -24.24901455861974
+       ],
+       [
+        -56.42901528554369,
+        -24.24902256975512
+       ],
+       [
+        -56.42899393946337,
+        -24.24929289336345
+       ],
+       [
+        -56.42887612709765,
+        -24.24928488220722
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-5-3",
+    "Manzana": "5",
+    "Lote": "3",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.42899393946337,
+        -24.24929289336345
+       ],
+       [
+        -56.42901528554369,
+        -24.24902256975512
+       ],
+       [
+        -56.42913309767925,
+        -24.24903058079955
+       ],
+       [
+        -56.42911175184585,
+        -24.24930090442873
+       ],
+       [
+        -56.42899393946337,
+        -24.24929289336345
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-5-4",
+    "Manzana": "5",
+    "Lote": "4",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 29.93m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.42911175184585,
+        -24.24930090442873
+       ],
+       [
+        -56.42913309767925,
+        -24.24903058079955
+       ],
+       [
+        -56.42925090983157,
+        -24.24903859175301
+       ],
+       [
+        -56.42922956699245,
+        -24.24930822736299
+       ],
+       [
+        -56.42911175184585,
+        -24.24930090442873
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-5-5",
+    "Manzana": "5",
+    "Lote": "5",
+    "Superficie": "360,00",
+    "Lados": "29.93m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.42922956699245,
+        -24.24930822736299
+       ],
+       [
+        -56.42925090983157,
+        -24.24903859175301
+       ],
+       [
+        -56.42936872474721,
+        -24.2490459145754
+       ],
+       [
+        -56.42934737940783,
+        -24.24931623824631
+       ],
+       [
+        -56.42922956699245,
+        -24.24930822736299
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-5-6",
+    "Manzana": "5",
+    "Lote": "6",
+    "Superficie": "360,00",
+    "Lados": "11.99m x 30.02m x 11.99m x 30.02m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.42937741242245,
+        -24.2489379232746
+       ],
+       [
+        -56.42936872474721,
+        -24.2490459145754
+       ],
+       [
+        -56.42907381768929,
+        -24.24902622985911
+       ],
+       [
+        -56.42908250561146,
+        -24.24891823857948
+       ],
+       [
+        -56.42937741242245,
+        -24.2489379232746
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-5-7",
+    "Manzana": "5",
+    "Lote": "7",
+    "Superficie": "360,00",
+    "Lados": "11.99m x 30.02m x 11.99m x 30.02m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.42938610008102,
+        -24.2488299319715
+       ],
+       [
+        -56.42937741242245,
+        -24.2489379232746
+       ],
+       [
+        -56.42908250561146,
+        -24.24891823857948
+       ],
+       [
+        -56.42909119351694,
+        -24.24881024729754
+       ],
+       [
+        -56.42938610008102,
+        -24.2488299319715
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-5-8",
+    "Manzana": "5",
+    "Lote": "8",
+    "Superficie": "360,00",
+    "Lados": "11.99m x 30.02m x 11.99m x 30.02m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.42909119351694,
+        -24.24881024729754
+       ],
+       [
+        -56.42908250561146,
+        -24.24891823857948
+       ],
+       [
+        -56.42878759890381,
+        -24.24889855331434
+       ],
+       [
+        -56.42879628705622,
+        -24.24879056205358
+       ],
+       [
+        -56.42909119351694,
+        -24.24881024729754
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-5-9",
+    "Manzana": "5",
+    "Lote": "9",
+    "Superficie": "360,00",
+    "Lados": "11.99m x 29.94m x 12.06m x 30.02m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.42908250561146,
+        -24.24891823857948
+       ],
+       [
+        -56.42907381768929,
+        -24.24902622985911
+       ],
+       [
+        -56.42877965857316,
+        -24.24900723543343
+       ],
+       [
+        -56.42878759890381,
+        -24.24889855331434
+       ],
+       [
+        -56.42908250561146,
+        -24.24891823857948
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-6-1",
+    "Manzana": "6",
+    "Lote": "1",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 29.93m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.42947253480357,
+        -24.2497412351207
+       ],
+       [
+        -56.4294938799696,
+        -24.24947091144366
+       ],
+       [
+        -56.42961169255569,
+        -24.24947892212523
+       ],
+       [
+        -56.42959035038206,
+        -24.24974855778308
+       ],
+       [
+        -56.42947253480357,
+        -24.2497412351207
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-6-2",
+    "Manzana": "6",
+    "Lote": "2",
+    "Superficie": "360,00",
+    "Lados": "29.93m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.42959035038206,
+        -24.24974855778308
+       ],
+       [
+        -56.42961169255569,
+        -24.24947892212523
+       ],
+       [
+        -56.42972950790323,
+        -24.24948624467574
+       ],
+       [
+        -56.42970816323122,
+        -24.24975656839451
+       ],
+       [
+        -56.42959035038206,
+        -24.24974855778308
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-6-3",
+    "Manzana": "6",
+    "Lote": "3",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.42970816323122,
+        -24.24975656839451
+       ],
+       [
+        -56.42972950790323,
+        -24.24948624467574
+       ],
+       [
+        -56.42984732052221,
+        -24.24949425517537
+       ],
+       [
+        -56.42982597609714,
+        -24.24976457891499
+       ],
+       [
+        -56.42970816323122,
+        -24.24975656839451
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-6-4",
+    "Manzana": "6",
+    "Lote": "4",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 29.93m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.42982597609714,
+        -24.24976457891499
+       ],
+       [
+        -56.42984732052221,
+        -24.24949425517537
+       ],
+       [
+        -56.42996513315796,
+        -24.24950226558405
+       ],
+       [
+        -56.42994379172339,
+        -24.24977190130441
+       ],
+       [
+        -56.42982597609714,
+        -24.24976457891499
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-6-5",
+    "Manzana": "6",
+    "Lote": "5",
+    "Superficie": "360,00",
+    "Lados": "29.93m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.42994379172339,
+        -24.24977190130441
+       ],
+       [
+        -56.42996513315796,
+        -24.24950226558405
+       ],
+       [
+        -56.43008294855325,
+        -24.24950958786161
+       ],
+       [
+        -56.4300616046222,
+        -24.24977991164294
+       ],
+       [
+        -56.42994379172339,
+        -24.24977190130441
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-7-1",
+    "Manzana": "7",
+    "Lote": "1",
+    "Superficie": "360,00",
+    "Lados": "29.93m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.42950496487842,
+        -24.24932646246723
+       ],
+       [
+        -56.42952630714169,
+        -24.24905682680852
+       ],
+       [
+        -56.42964412209459,
+        -24.24906414941824
+       ],
+       [
+        -56.42962277733253,
+        -24.24933447313791
+       ],
+       [
+        -56.42950496487842,
+        -24.24932646246723
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-7-2",
+    "Manzana": "7",
+    "Lote": "2",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.42962277733253,
+        -24.24933447313791
+       ],
+       [
+        -56.42964412209459,
+        -24.24906414941824
+       ],
+       [
+        -56.42976193431854,
+        -24.24907215997712
+       ],
+       [
+        -56.42974058980341,
+        -24.24934248371763
+       ],
+       [
+        -56.42962277733253,
+        -24.24933447313791
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-7-3",
+    "Manzana": "7",
+    "Lote": "3",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 29.93m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.42974058980341,
+        -24.24934248371763
+       ],
+       [
+        -56.42976193431854,
+        -24.24907215997712
+       ],
+       [
+        -56.42987974655924,
+        -24.24908017044503
+       ],
+       [
+        -56.42985840503502,
+        -24.24934980616626
+       ],
+       [
+        -56.42974058980341,
+        -24.24934248371763
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-7-4",
+    "Manzana": "7",
+    "Lote": "4",
+    "Superficie": "360,00",
+    "Lados": "29.93m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.42985840503502,
+        -24.24934980616626
+       ],
+       [
+        -56.42987974655924,
+        -24.24908017044503
+       ],
+       [
+        -56.42999756155991,
+        -24.24908749278181
+       ],
+       [
+        -56.42997621753879,
+        -24.24935781656404
+       ],
+       [
+        -56.42985840503502,
+        -24.24934980616626
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-7-5",
+    "Manzana": "7",
+    "Lote": "5",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.42997621753879,
+        -24.24935781656404
+       ],
+       [
+        -56.42999756155991,
+        -24.24908749278181
+       ],
+       [
+        -56.43011537383351,
+        -24.24909550306779
+       ],
+       [
+        -56.43009403005932,
+        -24.24936582687085
+       ],
+       [
+        -56.42997621753879,
+        -24.24935781656404
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-7-6",
+    "Manzana": "7",
+    "Lote": "6",
+    "Superficie": "360,00",
+    "Lados": "11.99m x 29.94m x 11.98m x 30.02m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43012406088356,
+        -24.2489875117134
+       ],
+       [
+        -56.43011537383351,
+        -24.24909550306779
+       ],
+       [
+        -56.42982121710322,
+        -24.2490758226101
+       ],
+       [
+        -56.42982915381149,
+        -24.24896782846142
+       ],
+       [
+        -56.43012406088356,
+        -24.2489875117134
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-7-7",
+    "Manzana": "7",
+    "Lote": "7",
+    "Superficie": "360,00",
+    "Lados": "11.99m x 30.02m x 11.99m x 30.02m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43013274791693,
+        -24.24887952035672
+       ],
+       [
+        -56.43012406088356,
+        -24.2489875117134
+       ],
+       [
+        -56.42982915381149,
+        -24.24896782846142
+       ],
+       [
+        -56.42983784109179,
+        -24.24885983712591
+       ],
+       [
+        -56.43013274791693,
+        -24.24887952035672
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-7-8",
+    "Manzana": "7",
+    "Lote": "8",
+    "Superficie": "360,00",
+    "Lados": "11.99m x 30.02m x 11.99m x 30.02m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.42983784109179,
+        -24.24885983712591
+       ],
+       [
+        -56.42982915381149,
+        -24.24896782846142
+       ],
+       [
+        -56.42953424684276,
+        -24.24894814463944
+       ],
+       [
+        -56.42954293436998,
+        -24.24884015332509
+       ],
+       [
+        -56.42983784109179,
+        -24.24885983712591
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-7-9",
+    "Manzana": "7",
+    "Lote": "9",
+    "Superficie": "360,00",
+    "Lados": "11.98m x 30.01m x 12.06m x 30.02m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.42982915381149,
+        -24.24896782846142
+       ],
+       [
+        -56.42982121710322,
+        -24.2490758226101
+       ],
+       [
+        -56.42952630714169,
+        -24.24905682680852
+       ],
+       [
+        -56.42953424684276,
+        -24.24894814463944
+       ],
+       [
+        -56.42982915381149,
+        -24.24896782846142
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-8-1",
+    "Manzana": "8",
+    "Lote": "1",
+    "Superficie": "984,95",
+    "Lados": "33.83m x 30.01m x 31.77m x 30.07m",
+    "Estado": "Edificio Publico",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43057296137646,
+        -24.24954238655891
+       ],
+       [
+        -56.43024053159541,
+        -24.24952049936603
+       ],
+       [
+        -56.43021918799462,
+        -24.24979082317523
+       ],
+       [
+        -56.43053135793924,
+        -24.24981125842317
+       ],
+       [
+        -56.43057296137646,
+        -24.24954238655891
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-9-1",
+    "Manzana": "9",
+    "Lote": "1",
+    "Superficie": "360,00",
+    "Lados": "11.99m x 30.01m x 11.99m x 30.01m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43027295911148,
+        -24.2491057264896
+       ],
+       [
+        -56.4303907714238,
+        -24.24911373656292
+       ],
+       [
+        -56.43036942822695,
+        -24.24938406041472
+       ],
+       [
+        -56.43025161566769,
+        -24.24937605032056
+       ],
+       [
+        -56.43027295911148,
+        -24.2491057264896
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-9-2",
+    "Manzana": "9",
+    "Lote": "2",
+    "Superficie": "360,00",
+    "Lados": "11.99m x 30.01m x 11.99m x 30.01m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.4303907714238,
+        -24.24911373656292
+       ],
+       [
+        -56.43050858375289,
+        -24.24912174654528
+       ],
+       [
+        -56.43048724080296,
+        -24.24939207041793
+       ],
+       [
+        -56.43036942822695,
+        -24.24938406041472
+       ],
+       [
+        -56.4303907714238,
+        -24.24911373656292
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-9-3",
+    "Manzana": "9",
+    "Lote": "3",
+    "Superficie": "361,94",
+    "Lados": "11.00m x 30.08m x 13.14m x 30.01m",
+    "Estado": "Edificio Publico",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43048724080296,
+        -24.24939207041793
+       ],
+       [
+        -56.43059529845659,
+        -24.24939935573857
+       ],
+       [
+        -56.43063765219582,
+        -24.24913048664878
+       ],
+       [
+        -56.43050858375289,
+        -24.24912174654528
+       ],
+       [
+        -56.43048724080296,
+        -24.24939207041793
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-9-4",
+    "Manzana": "9",
+    "Lote": "4",
+    "Superficie": "450,49",
+    "Lados": "12.08m x 37.96m x 11.99m x 37.12m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43063765219582,
+        -24.24913048664878
+       ],
+       [
+        -56.43065459528202,
+        -24.24902252618185
+       ],
+       [
+        -56.43028164602955,
+        -24.2489977351239
+       ],
+       [
+        -56.43027295911148,
+        -24.2491057264896
+       ],
+       [
+        -56.43063765219582,
+        -24.24913048664878
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-9-5",
+    "Manzana": "9",
+    "Lote": "5",
+    "Superficie": "460,61",
+    "Lados": "11.99m x 37.96m x 11.98m x 38.80m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43067078501024,
+        -24.24891525093999
+       ],
+       [
+        -56.43065459528202,
+        -24.24902252618185
+       ],
+       [
+        -56.43028164602955,
+        -24.2489977351239
+       ],
+       [
+        -56.43028958234328,
+        -24.24888974094279
+       ],
+       [
+        -56.43067078501024,
+        -24.24891525093999
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-10-1",
+    "Manzana": "10",
+    "Lote": "1",
+    "Superficie": "2131,35",
+    "Lados": "69.96m x 30.08m x 72.10m x 30.01m",
+    "Estado": "Plaza",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43175334948707,
+        -24.24962042524603
+       ],
+       [
+        -56.43106597685279,
+        -24.24957519491997
+       ],
+       [
+        -56.43102362384349,
+        -24.24984406412732
+       ],
+       [
+        -56.4317320090578,
+        -24.24989074932287
+       ],
+       [
+        -56.43175334948707,
+        -24.24962042524603
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-11-1",
+    "Manzana": "11",
+    "Lote": "1",
+    "Superficie": "3616,30",
+    "Lados": "65.07m x 54.07m x 68.82m x 53.99m",
+    "Estado": "Plaza",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43180314068908,
+        -24.24899035705185
+       ],
+       [
+        -56.43116379810477,
+        -24.24894805894241
+       ],
+       [
+        -56.43108831612707,
+        -24.24943147597749
+       ],
+       [
+        -56.43176442913057,
+        -24.24947666410108
+       ],
+       [
+        -56.43180314068908,
+        -24.24899035705185
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-12-1",
+    "Manzana": "12",
+    "Lote": "1",
+    "Superficie": "360,00",
+    "Lados": "29.93m x 12.06m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43188959548035,
+        -24.24990097108966
+       ],
+       [
+        -56.431910182254,
+        -24.24963133222008
+       ],
+       [
+        -56.43202874850486,
+        -24.24963865580018
+       ],
+       [
+        -56.43200740865295,
+        -24.24990897992571
+       ],
+       [
+        -56.43188959548035,
+        -24.24990097108966
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-12-2",
+    "Manzana": "12",
+    "Lote": "2",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43200740865295,
+        -24.24990897992571
+       ],
+       [
+        -56.43202874850486,
+        -24.24963865580018
+       ],
+       [
+        -56.43214656144728,
+        -24.24964666452444
+       ],
+       [
+        -56.43212522184231,
+        -24.2499169886708
+       ],
+       [
+        -56.43200740865295,
+        -24.24990897992571
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-12-3",
+    "Manzana": "12",
+    "Lote": "3",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43212522184231,
+        -24.2499169886708
+       ],
+       [
+        -56.43214656144728,
+        -24.24964666452444
+       ],
+       [
+        -56.43226437440644,
+        -24.24965467315774
+       ],
+       [
+        -56.43224303504841,
+        -24.24992499732491
+       ],
+       [
+        -56.43212522184231,
+        -24.2499169886708
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-12-4",
+    "Manzana": "12",
+    "Lote": "4",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 29.93m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43224303504841,
+        -24.24992499732491
+       ],
+       [
+        -56.43226437440644,
+        -24.24965467315774
+       ],
+       [
+        -56.43238218738235,
+        -24.24966268170007
+       ],
+       [
+        -56.43236085100186,
+        -24.2499323178477
+       ],
+       [
+        -56.43224303504841,
+        -24.24992499732491
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-12-5",
+    "Manzana": "12",
+    "Lote": "5",
+    "Superficie": "360,00",
+    "Lados": "29.93m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43236085100186,
+        -24.2499323178477
+       ],
+       [
+        -56.43238218738235,
+        -24.24966268170007
+       ],
+       [
+        -56.43250000310482,
+        -24.24967000211102
+       ],
+       [
+        -56.43247866424083,
+        -24.24994032631987
+       ],
+       [
+        -56.43236085100186,
+        -24.2499323178477
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-13-1",
+    "Manzana": "13",
+    "Lote": "1",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43192201504696,
+        -24.24948688582545
+       ],
+       [
+        -56.43194335498904,
+        -24.24921656169901
+       ],
+       [
+        -56.43206116753642,
+        -24.24922457048255
+       ],
+       [
+        -56.43203982784129,
+        -24.24949489462981
+       ],
+       [
+        -56.43192201504696,
+        -24.24948688582545
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-13-2",
+    "Manzana": "13",
+    "Lote": "2",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43203982784129,
+        -24.24949489462981
+       ],
+       [
+        -56.43206116753642,
+        -24.24922457048255
+       ],
+       [
+        -56.43217898010055,
+        -24.24923257917513
+       ],
+       [
+        -56.43215764065235,
+        -24.24950290334321
+       ],
+       [
+        -56.43203982784129,
+        -24.24949489462981
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-13-3",
+    "Manzana": "13",
+    "Lote": "3",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 29.93m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43215764065235,
+        -24.24950290334321
+       ],
+       [
+        -56.43217898010055,
+        -24.24923257917513
+       ],
+       [
+        -56.43229679268143,
+        -24.24924058777674
+       ],
+       [
+        -56.43227545621116,
+        -24.24951022392525
+       ],
+       [
+        -56.43215764065235,
+        -24.24950290334321
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-13-4",
+    "Manzana": "13",
+    "Lote": "4",
+    "Superficie": "360,00",
+    "Lados": "29.93m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43227545621116,
+        -24.24951022392525
+       ],
+       [
+        -56.43229679268143,
+        -24.24924058777674
+       ],
+       [
+        -56.43241460800927,
+        -24.24924790824694
+       ],
+       [
+        -56.4323932690551,
+        -24.24951823245669
+       ],
+       [
+        -56.43227545621116,
+        -24.24951022392525
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-13-5",
+    "Manzana": "13",
+    "Lote": "5",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.4323932690551,
+        -24.24951823245669
+       ],
+       [
+        -56.43241460800927,
+        -24.24924790824694
+       ],
+       [
+        -56.43253242062302,
+        -24.24925591666661
+       ],
+       [
+        -56.43251108191578,
+        -24.24952624089719
+       ],
+       [
+        -56.4323932690551,
+        -24.24951823245669
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-13-6",
+    "Manzana": "13",
+    "Lote": "6",
+    "Superficie": "360,00",
+    "Lados": "11.99m x 30.02m x 11.99m x 30.02m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43254110564915,
+        -24.2491479251389
+       ],
+       [
+        -56.43253242062302,
+        -24.24925591666661
+       ],
+       [
+        -56.4322375124595,
+        -24.24923623806531
+       ],
+       [
+        -56.43224619773257,
+        -24.24912824655874
+       ],
+       [
+        -56.43254110564915,
+        -24.2491479251389
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-13-7",
+    "Manzana": "13",
+    "Lote": "7",
+    "Superficie": "360,00",
+    "Lados": "11.99m x 30.02m x 11.99m x 30.02m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43254979065863,
+        -24.24903993360889
+       ],
+       [
+        -56.43254110564915,
+        -24.2491479251389
+       ],
+       [
+        -56.43224619773257,
+        -24.24912824655874
+       ],
+       [
+        -56.43225488298898,
+        -24.24902025504987
+       ],
+       [
+        -56.43254979065863,
+        -24.24903993360889
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-13-8",
+    "Manzana": "13",
+    "Lote": "8",
+    "Superficie": "360,00",
+    "Lados": "11.99m x 30.02m x 11.99m x 30.02m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43225488298898,
+        -24.24902025504987
+       ],
+       [
+        -56.43224619773257,
+        -24.24912824655874
+       ],
+       [
+        -56.43195128991925,
+        -24.24910856740858
+       ],
+       [
+        -56.43195997542258,
+        -24.24900057592085
+       ],
+       [
+        -56.43225488298898,
+        -24.24902025504987
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-13-9",
+    "Manzana": "13",
+    "Lote": "9",
+    "Superficie": "360,00",
+    "Lados": "11.99m x 29.94m x 11.98m x 30.02m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43224619773257,
+        -24.24912824655874
+       ],
+       [
+        -56.4322375124595,
+        -24.24923623806531
+       ],
+       [
+        -56.43194335498904,
+        -24.24921656169901
+       ],
+       [
+        -56.43195128991925,
+        -24.24910856740858
+       ],
+       [
+        -56.43224619773257,
+        -24.24912824655874
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-14-1",
+    "Manzana": "14",
+    "Lote": "1",
+    "Superficie": "360,00",
+    "Lados": "29.93m x 12.06m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43263625080106,
+        -24.24995054731543
+       ],
+       [
+        -56.43265683601305,
+        -24.2496809083176
+       ],
+       [
+        -56.43277540236537,
+        -24.2496882313174
+       ],
+       [
+        -56.43275406407874,
+        -24.24995855557493
+       ],
+       [
+        -56.43263625080106,
+        -24.24995054731543
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-14-2",
+    "Manzana": "14",
+    "Lote": "2",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43275406407874,
+        -24.24995855557493
+       ],
+       [
+        -56.43277540236537,
+        -24.2496882313174
+       ],
+       [
+        -56.43289321541285,
+        -24.24969623946513
+       ],
+       [
+        -56.43287187737316,
+        -24.24996656374348
+       ],
+       [
+        -56.43275406407874,
+        -24.24995855557493
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-14-3",
+    "Manzana": "14",
+    "Lote": "3",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43287187737316,
+        -24.24996656374348
+       ],
+       [
+        -56.43289321541285,
+        -24.24969623946513
+       ],
+       [
+        -56.43301102847707,
+        -24.24970424752189
+       ],
+       [
+        -56.43298969068432,
+        -24.24997457182105
+       ],
+       [
+        -56.43287187737316,
+        -24.24996656374348
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-14-4",
+    "Manzana": "14",
+    "Lote": "4",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 29.93m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43298969068432,
+        -24.24997457182105
+       ],
+       [
+        -56.43301102847707,
+        -24.24970424752189
+       ],
+       [
+        -56.43312884155804,
+        -24.24971225548768
+       ],
+       [
+        -56.43310750673882,
+        -24.2499818917672
+       ],
+       [
+        -56.43298969068432,
+        -24.24997457182105
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-14-5",
+    "Manzana": "14",
+    "Lote": "5",
+    "Superficie": "360,00",
+    "Lados": "29.93m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43310750673882,
+        -24.2499818917672
+       ],
+       [
+        -56.43312884155804,
+        -24.24971225548768
+       ],
+       [
+        -56.43324665738156,
+        -24.24971957532201
+       ],
+       [
+        -56.43322532008285,
+        -24.24998989966282
+       ],
+       [
+        -56.43310750673882,
+        -24.2499818917672
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-14-6",
+    "Manzana": "14",
+    "Lote": "6",
+    "Superficie": "480,00",
+    "Lados": "16.04m x 30.01m x 16.04m x 29.93m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43338290678074,
+        -24.25000011988714
+       ],
+       [
+        -56.43322532008285,
+        -24.24998989966282
+       ],
+       [
+        -56.43324665738156,
+        -24.24971957532201
+       ],
+       [
+        -56.43340424102408,
+        -24.24973048355898
+       ],
+       [
+        -56.43338290678074,
+        -24.25000011988714
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-14-7",
+    "Manzana": "14",
+    "Lote": "7",
+    "Superficie": "360,00",
+    "Lados": "29.93m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43338290678074,
+        -24.25000011988714
+       ],
+       [
+        -56.43340424102408,
+        -24.24973048355898
+       ],
+       [
+        -56.4335220568848,
+        -24.24973780318062
+       ],
+       [
+        -56.43350072016347,
+        -24.25000812757011
+       ],
+       [
+        -56.43338290678074,
+        -24.25000011988714
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-14-8",
+    "Manzana": "14",
+    "Lote": "8",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43350072016347,
+        -24.25000812757011
+       ],
+       [
+        -56.4335220568848,
+        -24.24973780318062
+       ],
+       [
+        -56.43363987003732,
+        -24.2497458107518
+       ],
+       [
+        -56.43361853356293,
+        -24.2500161351621
+       ],
+       [
+        -56.43350072016347,
+        -24.25000812757011
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-14-9",
+    "Manzana": "14",
+    "Lote": "9",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43361853356293,
+        -24.2500161351621
+       ],
+       [
+        -56.43363987003732,
+        -24.2497458107518
+       ],
+       [
+        -56.43375768320659,
+        -24.24975381823202
+       ],
+       [
+        -56.43373634697914,
+        -24.25002414266312
+       ],
+       [
+        -56.43361853356293,
+        -24.2500161351621
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-14-10",
+    "Manzana": "14",
+    "Lote": "10",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 29.93m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43373634697914,
+        -24.25002414266312
+       ],
+       [
+        -56.43375768320659,
+        -24.24975381823202
+       ],
+       [
+        -56.43387549639259,
+        -24.24976182562126
+       ],
+       [
+        -56.43385416313466,
+        -24.25003146203263
+       ],
+       [
+        -56.43373634697914,
+        -24.25002414266312
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-14-11",
+    "Manzana": "14",
+    "Lote": "11",
+    "Superficie": "360,00",
+    "Lados": "29.93m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43385416313466,
+        -24.25003146203263
+       ],
+       [
+        -56.43387549639259,
+        -24.24976182562126
+       ],
+       [
+        -56.43399331231713,
+        -24.24976914487897
+       ],
+       [
+        -56.43397197658373,
+        -24.25003946935171
+       ],
+       [
+        -56.43385416313466,
+        -24.25003146203263
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-15-1",
+    "Manzana": "15",
+    "Lote": "1",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43266866796985,
+        -24.24953646185033
+       ],
+       [
+        -56.43269000634668,
+        -24.2492661375919
+       ],
+       [
+        -56.43280781899913,
+        -24.24927414579891
+       ],
+       [
+        -56.43278648086923,
+        -24.24954447007817
+       ],
+       [
+        -56.43266866796985,
+        -24.24953646185033
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-15-2",
+    "Manzana": "15",
+    "Lote": "2",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43278648086923,
+        -24.24954447007817
+       ],
+       [
+        -56.43280781899913,
+        -24.24927414579891
+       ],
+       [
+        -56.43292563166832,
+        -24.24928215391495
+       ],
+       [
+        -56.43290429378536,
+        -24.24955247821502
+       ],
+       [
+        -56.43278648086923,
+        -24.24954447007817
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-15-3",
+    "Manzana": "15",
+    "Lote": "3",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 29.93m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43290429378536,
+        -24.24955247821502
+       ],
+       [
+        -56.43292563166832,
+        -24.24928215391495
+       ],
+       [
+        -56.43304344435426,
+        -24.24929016194003
+       ],
+       [
+        -56.43302210944523,
+        -24.24955979822045
+       ],
+       [
+        -56.43290429378536,
+        -24.24955247821502
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-15-4",
+    "Manzana": "15",
+    "Lote": "4",
+    "Superficie": "360,00",
+    "Lados": "29.93m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43302210944523,
+        -24.24955979822045
+       ],
+       [
+        -56.43304344435426,
+        -24.24929016194003
+       ],
+       [
+        -56.43316125978315,
+        -24.24929748183363
+       ],
+       [
+        -56.43313992239422,
+        -24.24956780617536
+       ],
+       [
+        -56.43302210944523,
+        -24.24955979822045
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-15-5",
+    "Manzana": "15",
+    "Lote": "5",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43313992239422,
+        -24.24956780617536
+       ],
+       [
+        -56.43316125978315,
+        -24.24929748183363
+       ],
+       [
+        -56.43327907250194,
+        -24.24930548967677
+       ],
+       [
+        -56.43325773535995,
+        -24.24957581403931
+       ],
+       [
+        -56.43313992239422,
+        -24.24956780617536
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-15-6",
+    "Manzana": "15",
+    "Lote": "6",
+    "Superficie": "360,00",
+    "Lados": "11.99m x 30.02m x 11.99m x 30.02m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43328775690286,
+        -24.24919749809555
+       ],
+       [
+        -56.43327907250194,
+        -24.24930548967677
+       ],
+       [
+        -56.4329841640776,
+        -24.24928581251869
+       ],
+       [
+        -56.43299284872545,
+        -24.24917782095859
+       ],
+       [
+        -56.43328775690286,
+        -24.24919749809555
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-15-7",
+    "Manzana": "15",
+    "Lote": "7",
+    "Superficie": "360,00",
+    "Lados": "11.99m x 30.02m x 11.99m x 30.02m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43329644128712,
+        -24.24908950651205
+       ],
+       [
+        -56.43328775690286,
+        -24.24919749809555
+       ],
+       [
+        -56.43299284872545,
+        -24.24917782095859
+       ],
+       [
+        -56.43300153335665,
+        -24.24906982939622
+       ],
+       [
+        -56.43329644128712,
+        -24.24908950651205
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-15-8",
+    "Manzana": "15",
+    "Lote": "8",
+    "Superficie": "360,00",
+    "Lados": "11.99m x 30.02m x 11.99m x 30.02m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43300153335665,
+        -24.24906982939622
+       ],
+       [
+        -56.43299284872545,
+        -24.24917782095859
+       ],
+       [
+        -56.43269794065128,
+        -24.24915814325161
+       ],
+       [
+        -56.43270662552941,
+        -24.24905015171037
+       ],
+       [
+        -56.43300153335665,
+        -24.24906982939622
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-15-9",
+    "Manzana": "15",
+    "Lote": "9",
+    "Superficie": "360,00",
+    "Lados": "11.99m x 29.94m x 11.98m x 30.02m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43299284872545,
+        -24.24917782095859
+       ],
+       [
+        -56.4329841640776,
+        -24.24928581251869
+       ],
+       [
+        -56.43269000634668,
+        -24.2492661375919
+       ],
+       [
+        -56.43269794065128,
+        -24.24915814325161
+       ],
+       [
+        -56.43299284872545,
+        -24.24917782095859
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-16-1",
+    "Manzana": "16",
+    "Lote": "1",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43341532155167,
+        -24.24958603422124
+       ],
+       [
+        -56.43343665836326,
+        -24.24931570983084
+       ],
+       [
+        -56.43355447112074,
+        -24.24932371746132
+       ],
+       [
+        -56.4335331345561,
+        -24.24959404187253
+       ],
+       [
+        -56.43341532155167,
+        -24.24958603422124
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-16-2",
+    "Manzana": "16",
+    "Lote": "2",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.4335331345561,
+        -24.24959404187253
+       ],
+       [
+        -56.43355447112074,
+        -24.24932371746132
+       ],
+       [
+        -56.43367228389497,
+        -24.24933172500084
+       ],
+       [
+        -56.43365094757728,
+        -24.24960204943286
+       ],
+       [
+        -56.4335331345561,
+        -24.24959404187253
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-16-3",
+    "Manzana": "16",
+    "Lote": "3",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 29.93m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43365094757728,
+        -24.24960204943286
+       ],
+       [
+        -56.43367228389497,
+        -24.24933172500084
+       ],
+       [
+        -56.43379009668594,
+        -24.24933973244939
+       ],
+       [
+        -56.43376876333816,
+        -24.24960936886165
+       ],
+       [
+        -56.43365094757728,
+        -24.24960204943286
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-16-4",
+    "Manzana": "16",
+    "Lote": "4",
+    "Superficie": "360,00",
+    "Lados": "29.93m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43376876333816,
+        -24.24960936886165
+       ],
+       [
+        -56.43379009668594,
+        -24.24933973244939
+       ],
+       [
+        -56.43390791221585,
+        -24.24934705176637
+       ],
+       [
+        -56.43388657639218,
+        -24.24961737624002
+       ],
+       [
+        -56.43376876333816,
+        -24.24960936886165
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-16-5",
+    "Manzana": "16",
+    "Lote": "5",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43388657639218,
+        -24.24961737624002
+       ],
+       [
+        -56.43390791221585,
+        -24.24934705176637
+       ],
+       [
+        -56.43402572503968,
+        -24.24935505903297
+       ],
+       [
+        -56.43400438946296,
+        -24.24962538352743
+       ],
+       [
+        -56.43388657639218,
+        -24.24961737624002
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-16-6",
+    "Manzana": "16",
+    "Lote": "6",
+    "Superficie": "360,00",
+    "Lados": "11.99m x 30.02m x 11.99m x 30.02m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43403440881537,
+        -24.24924706739827
+       ],
+       [
+        -56.43402572503968,
+        -24.24935505903297
+       ],
+       [
+        -56.43373081635457,
+        -24.24933538331809
+       ],
+       [
+        -56.43373950037721,
+        -24.24922739170452
+       ],
+       [
+        -56.43403440881537,
+        -24.24924706739827
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-16-7",
+    "Manzana": "16",
+    "Lote": "7",
+    "Superficie": "360,00",
+    "Lados": "11.99m x 30.02m x 11.99m x 30.02m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43404309257441,
+        -24.24913907576128
+       ],
+       [
+        -56.43403440881537,
+        -24.24924706739827
+       ],
+       [
+        -56.43373950037721,
+        -24.24922739170452
+       ],
+       [
+        -56.43374818438318,
+        -24.24911940008865
+       ],
+       [
+        -56.43404309257441,
+        -24.24913907576128
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-16-8",
+    "Manzana": "16",
+    "Lote": "8",
+    "Superficie": "360,00",
+    "Lados": "11.99m x 30.02m x 11.99m x 30.02m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43374818438318,
+        -24.24911940008865
+       ],
+       [
+        -56.43373950037721,
+        -24.24922739170452
+       ],
+       [
+        -56.43344459204224,
+        -24.24920771544074
+       ],
+       [
+        -56.43345327629516,
+        -24.249099723846
+       ],
+       [
+        -56.43374818438318,
+        -24.24911940008865
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-16-9",
+    "Manzana": "16",
+    "Lote": "9",
+    "Superficie": "360,00",
+    "Lados": "11.99m x 29.94m x 11.98m x 30.02m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43373950037721,
+        -24.24922739170452
+       ],
+       [
+        -56.43373081635457,
+        -24.24933538331809
+       ],
+       [
+        -56.43343665836326,
+        -24.24931570983084
+       ],
+       [
+        -56.43344459204224,
+        -24.24920771544074
+       ],
+       [
+        -56.43373950037721,
+        -24.24922739170452
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-17-1",
+    "Manzana": "17",
+    "Lote": "1",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.4341619757923,
+        -24.24963560293813
+       ],
+       [
+        -56.43418331103861,
+        -24.24936527841583
+       ],
+       [
+        -56.43430112390111,
+        -24.24937328546978
+       ],
+       [
+        -56.43427978890175,
+        -24.24964361001288
+       ],
+       [
+        -56.4341619757923,
+        -24.24963560293813
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-17-2",
+    "Manzana": "17",
+    "Lote": "2",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43427978890175,
+        -24.24964361001288
+       ],
+       [
+        -56.43430112390111,
+        -24.24937328546978
+       ],
+       [
+        -56.43441893678036,
+        -24.24938129243275
+       ],
+       [
+        -56.43439760202794,
+        -24.24965161699666
+       ],
+       [
+        -56.43427978890175,
+        -24.24964361001288
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-17-3",
+    "Manzana": "17",
+    "Lote": "3",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43439760202794,
+        -24.24965161699666
+       ],
+       [
+        -56.43441893678036,
+        -24.24938129243275
+       ],
+       [
+        -56.43453675239515,
+        -24.2493886112641
+       ],
+       [
+        -56.43451541788983,
+        -24.24965893584884
+       ],
+       [
+        -56.43439760202794,
+        -24.24965161699666
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-17-4",
+    "Manzana": "17",
+    "Lote": "4",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43451541788983,
+        -24.24965893584884
+       ],
+       [
+        -56.43453675239515,
+        -24.2493886112641
+       ],
+       [
+        -56.43465456530725,
+        -24.24939661804513
+       ],
+       [
+        -56.43463323104886,
+        -24.24966694265066
+       ],
+       [
+        -56.43451541788983,
+        -24.24965893584884
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-17-5",
+    "Manzana": "17",
+    "Lote": "5",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43463323104886,
+        -24.24966694265066
+       ],
+       [
+        -56.43465456530725,
+        -24.24939661804513
+       ],
+       [
+        -56.43477237823608,
+        -24.2494046247352
+       ],
+       [
+        -56.43475104422463,
+        -24.24967494936152
+       ],
+       [
+        -56.43463323104886,
+        -24.24966694265066
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-17-6",
+    "Manzana": "17",
+    "Lote": "6",
+    "Superficie": "360,00",
+    "Lados": "11.99m x 30.02m x 11.99m x 30.02m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43478106138655,
+        -24.24929663304702
+       ],
+       [
+        -56.43477237823608,
+        -24.2494046247352
+       ],
+       [
+        -56.43447746929026,
+        -24.24938495046354
+       ],
+       [
+        -56.43448615268768,
+        -24.24927695879649
+       ],
+       [
+        -56.43478106138655,
+        -24.24929663304702
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-17-7",
+    "Manzana": "17",
+    "Lote": "7",
+    "Superficie": "360,00",
+    "Lados": "11.99m x 30.02m x 11.99m x 30.02m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43478974452038,
+        -24.24918864135657
+       ],
+       [
+        -56.43478106138655,
+        -24.24929663304702
+       ],
+       [
+        -56.43448615268768,
+        -24.24927695879649
+       ],
+       [
+        -56.43449483606844,
+        -24.24916896712715
+       ],
+       [
+        -56.43478974452038,
+        -24.24918864135657
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-17-8",
+    "Manzana": "17",
+    "Lote": "8",
+    "Superficie": "360,00",
+    "Lados": "11.99m x 30.02m x 11.99m x 30.02m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43449483606844,
+        -24.24916896712715
+       ],
+       [
+        -56.43448615268768,
+        -24.24927695879649
+       ],
+       [
+        -56.43419124409199,
+        -24.24925728397592
+       ],
+       [
+        -56.43419992771969,
+        -24.2491492923277
+       ],
+       [
+        -56.43449483606844,
+        -24.24916896712715
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-17-9",
+    "Manzana": "17",
+    "Lote": "9",
+    "Superficie": "360,00",
+    "Lados": "11.99m x 29.94m x 11.98m x 30.02m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43448615268768,
+        -24.24927695879649
+       ],
+       [
+        -56.43447746929026,
+        -24.24938495046354
+       ],
+       [
+        -56.43418331103861,
+        -24.24936527841583
+       ],
+       [
+        -56.43419124409199,
+        -24.24925728397592
+       ],
+       [
+        -56.43448615268768,
+        -24.24927695879649
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-18-1",
+    "Manzana": "18",
+    "Lote": "1",
+    "Superficie": "360,00",
+    "Lados": "29.93m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43412956341923,
+        -24.25004968880478
+       ],
+       [
+        -56.43415089610127,
+        -24.24978005234478
+       ],
+       [
+        -56.43426871206302,
+        -24.2497873713898
+       ],
+       [
+        -56.43424737690698,
+        -24.25005769591119
+       ],
+       [
+        -56.43412956341923,
+        -24.25004968880478
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-18-2",
+    "Manzana": "18",
+    "Lote": "2",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43424737690698,
+        -24.25005769591119
+       ],
+       [
+        -56.43426871206302,
+        -24.2497873713898
+       ],
+       [
+        -56.43438652532055,
+        -24.24979537838444
+       ],
+       [
+        -56.43436519041147,
+        -24.25006570292663
+       ],
+       [
+        -56.43424737690698,
+        -24.25005769591119
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-18-3",
+    "Manzana": "18",
+    "Lote": "3",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43436519041147,
+        -24.25006570292663
+       ],
+       [
+        -56.43438652532055,
+        -24.24979537838444
+       ],
+       [
+        -56.43450433859483,
+        -24.2498033852881
+       ],
+       [
+        -56.4344830039327,
+        -24.25007370985109
+       ],
+       [
+        -56.43436519041147,
+        -24.25006570292663
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-18-4",
+    "Manzana": "18",
+    "Lote": "4",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.4344830039327,
+        -24.25007370985109
+       ],
+       [
+        -56.43450433859483,
+        -24.2498033852881
+       ],
+       [
+        -56.43462215460426,
+        -24.24981070406016
+       ],
+       [
+        -56.43460082018922,
+        -24.25008102864398
+       ],
+       [
+        -56.4344830039327,
+        -24.25007370985109
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-18-5",
+    "Manzana": "18",
+    "Lote": "5",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43460082018922,
+        -24.25008102864398
+       ],
+       [
+        -56.43462215460426,
+        -24.24981070406016
+       ],
+       [
+        -56.43473996791139,
+        -24.24981871078188
+       ],
+       [
+        -56.4347186337433,
+        -24.25008903538649
+       ],
+       [
+        -56.43460082018922,
+        -24.25008102864398
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-18-6",
+    "Manzana": "18",
+    "Lote": "6",
+    "Superficie": "480,00",
+    "Lados": "16.04m x 30.01m x 16.04m x 30.01m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.4348762207164,
+        -24.25009925406832
+       ],
+       [
+        -56.4347186337433,
+        -24.25008903538649
+       ],
+       [
+        -56.43473996791139,
+        -24.24981871078188
+       ],
+       [
+        -56.43489755455407,
+        -24.24982892943586
+       ],
+       [
+        -56.4348762207164,
+        -24.25009925406832
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-18-7",
+    "Manzana": "18",
+    "Lote": "7",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.4348762207164,
+        -24.25009925406832
+       ],
+       [
+        -56.43489755455407,
+        -24.24982892943586
+       ],
+       [
+        -56.43501536789987,
+        -24.24983693594492
+       ],
+       [
+        -56.43499403430915,
+        -24.25010726059817
+       ],
+       [
+        -56.4348762207164,
+        -24.25009925406832
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-18-8",
+    "Manzana": "18",
+    "Lote": "8",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43499403430915,
+        -24.25010726059817
+       ],
+       [
+        -56.43501536789987,
+        -24.24983693594492
+       ],
+       [
+        -56.4351331812624,
+        -24.249844942363
+       ],
+       [
+        -56.43511184791863,
+        -24.25011526703704
+       ],
+       [
+        -56.43499403430915,
+        -24.25010726059817
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-18-9",
+    "Manzana": "18",
+    "Lote": "9",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 29.93m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43511184791863,
+        -24.25011526703704
+       ],
+       [
+        -56.4351331812624,
+        -24.249844942363
+       ],
+       [
+        -56.43525099464167,
+        -24.24985294869011
+       ],
+       [
+        -56.43522966426004,
+        -24.25012258534427
+       ],
+       [
+        -56.43511184791863,
+        -24.25011526703704
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-18-10",
+    "Manzana": "18",
+    "Lote": "10",
+    "Superficie": "360,00",
+    "Lados": "29.93m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43522966426004,
+        -24.25012258534427
+       ],
+       [
+        -56.43525099464167,
+        -24.24985294869011
+       ],
+       [
+        -56.43536881075207,
+        -24.24986026688554
+       ],
+       [
+        -56.43534747790237,
+        -24.2501305916012
+       ],
+       [
+        -56.43522966426004,
+        -24.25012258534427
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-18-11",
+    "Manzana": "18",
+    "Lote": "11",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43534747790237,
+        -24.2501305916012
+       ],
+       [
+        -56.43536881075207,
+        -24.24986026688554
+       ],
+       [
+        -56.43548662416419,
+        -24.2498682730307
+       ],
+       [
+        -56.43546529156143,
+        -24.25013859776715
+       ],
+       [
+        -56.43534747790237,
+        -24.2501305916012
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-19-1",
+    "Manzana": "19",
+    "Lote": "1",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43490863069157,
+        -24.24968516800099
+       ],
+       [
+        -56.43492996437259,
+        -24.24941484334682
+       ],
+       [
+        -56.4350477773401,
+        -24.24942284982423
+       ],
+       [
+        -56.43502644390602,
+        -24.24969317449919
+       ],
+       [
+        -56.43490863069157,
+        -24.24968516800099
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-19-2",
+    "Manzana": "19",
+    "Lote": "2",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 29.93m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43502644390602,
+        -24.24969317449919
+       ],
+       [
+        -56.4350477773401,
+        -24.24942284982423
+       ],
+       [
+        -56.43516559032434,
+        -24.24943085621067
+       ],
+       [
+        -56.43514425985279,
+        -24.24970049286572
+       ],
+       [
+        -56.43502644390602,
+        -24.24969317449919
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-19-3",
+    "Manzana": "19",
+    "Lote": "3",
+    "Superficie": "360,00",
+    "Lados": "29.93m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43514425985279,
+        -24.24970049286572
+       ],
+       [
+        -56.43516559032434,
+        -24.24943085621067
+       ],
+       [
+        -56.43528340604012,
+        -24.2494381744654
+       ],
+       [
+        -56.43526207310008,
+        -24.24970849918197
+       ],
+       [
+        -56.43514425985279,
+        -24.24970049286572
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-19-4",
+    "Manzana": "19",
+    "Lote": "4",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43526207310008,
+        -24.24970849918197
+       ],
+       [
+        -56.43528340604012,
+        -24.2494381744654
+       ],
+       [
+        -56.4354012190572,
+        -24.24944618066988
+       ],
+       [
+        -56.4353798863641,
+        -24.24971650540725
+       ],
+       [
+        -56.43526207310008,
+        -24.24970849918197
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-19-5",
+    "Manzana": "19",
+    "Lote": "5",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.4353798863641,
+        -24.24971650540725
+       ],
+       [
+        -56.4354012190572,
+        -24.24944618066988
+       ],
+       [
+        -56.43551903209101,
+        -24.2494541867834
+       ],
+       [
+        -56.43549769964486,
+        -24.24972451154157
+       ],
+       [
+        -56.4353798863641,
+        -24.24971650540725
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-19-6",
+    "Manzana": "19",
+    "Lote": "6",
+    "Superficie": "360,00",
+    "Lados": "11.99m x 29.94m x 11.98m x 30.02m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43552771461625,
+        -24.24934619504178
+       ],
+       [
+        -56.43551903209101,
+        -24.2494541867834
+       ],
+       [
+        -56.43522487347605,
+        -24.24943451674382
+       ],
+       [
+        -56.43523280565672,
+        -24.24932652223447
+       ],
+       [
+        -56.43552771461625,
+        -24.24934619504178
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-19-7",
+    "Manzana": "19",
+    "Lote": "7",
+    "Superficie": "360,00",
+    "Lados": "11.99m x 30.02m x 11.99m x 30.02m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43553639712484,
+        -24.24923820329787
+       ],
+       [
+        -56.43552771461625,
+        -24.24934619504178
+       ],
+       [
+        -56.43523280565672,
+        -24.24932652223447
+       ],
+       [
+        -56.43524148841226,
+        -24.24921853051168
+       ],
+       [
+        -56.43553639712484,
+        -24.24923820329787
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-19-8",
+    "Manzana": "19",
+    "Lote": "8",
+    "Superficie": "360,00",
+    "Lados": "11.99m x 30.02m x 11.99m x 30.02m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43524148841226,
+        -24.24921853051168
+       ],
+       [
+        -56.43523280565672,
+        -24.24932652223447
+       ],
+       [
+        -56.43493789680037,
+        -24.24930684885714
+       ],
+       [
+        -56.43494657980285,
+        -24.24919885715545
+       ],
+       [
+        -56.43524148841226,
+        -24.24921853051168
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-19-9",
+    "Manzana": "19",
+    "Lote": "9",
+    "Superficie": "360,00",
+    "Lados": "11.98m x 30.02m x 11.98m x 30.02m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43523280565672,
+        -24.24932652223447
+       ],
+       [
+        -56.43522487347605,
+        -24.24943451674382
+       ],
+       [
+        -56.43492996437259,
+        -24.24941484334682
+       ],
+       [
+        -56.43493789680037,
+        -24.24930684885714
+       ],
+       [
+        -56.43523280565672,
+        -24.24932652223447
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-20-1",
+    "Manzana": "20",
+    "Lote": "1",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43565528624934,
+        -24.24973472940979
+       ],
+       [
+        -56.43567661836508,
+        -24.2494644046238
+       ],
+       [
+        -56.43579443143755,
+        -24.24947241052467
+       ],
+       [
+        -56.43577309956877,
+        -24.24974273533144
+       ],
+       [
+        -56.43565528624934,
+        -24.24973472940979
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-20-2",
+    "Manzana": "20",
+    "Lote": "2",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 29.93m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43577309956877,
+        -24.24974273533144
+       ],
+       [
+        -56.43579443143755,
+        -24.24947241052467
+       ],
+       [
+        -56.43591224452676,
+        -24.24948041633456
+       ],
+       [
+        -56.4358909156165,
+        -24.24975005312133
+       ],
+       [
+        -56.43577309956877,
+        -24.24974273533144
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-20-3",
+    "Manzana": "20",
+    "Lote": "3",
+    "Superficie": "360,00",
+    "Lados": "29.93m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.4358909156165,
+        -24.24975005312133
+       ],
+       [
+        -56.43591224452676,
+        -24.24948041633456
+       ],
+       [
+        -56.4360300603435,
+        -24.24948773401266
+       ],
+       [
+        -56.43600872896876,
+        -24.24975805886103
+       ],
+       [
+        -56.4358909156165,
+        -24.24975005312133
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-20-4",
+    "Manzana": "20",
+    "Lote": "4",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43600872896876,
+        -24.24975805886103
+       ],
+       [
+        -56.4360300603435,
+        -24.24948773401266
+       ],
+       [
+        -56.43614787346554,
+        -24.24949573964061
+       ],
+       [
+        -56.43612654233775,
+        -24.24976606450976
+       ],
+       [
+        -56.43600872896876,
+        -24.24975805886103
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-20-5",
+    "Manzana": "20",
+    "Lote": "5",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.00m x 12.07m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43612654233775,
+        -24.24976606450976
+       ],
+       [
+        -56.43614787346554,
+        -24.24949573964061
+       ],
+       [
+        -56.43626568660432,
+        -24.24950374517758
+       ],
+       [
+        -56.4362451063171,
+        -24.24977407285136
+       ],
+       [
+        -56.43612654233775,
+        -24.24976606450976
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-20-6",
+    "Manzana": "20",
+    "Lote": "6",
+    "Superficie": "360,00",
+    "Lados": "11.99m x 29.94m x 11.98m x 30.02m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43627436850431,
+        -24.24939575338253
+       ],
+       [
+        -56.43626568660432,
+        -24.24950374517758
+       ],
+       [
+        -56.43597152772914,
+        -24.24948407657756
+       ],
+       [
+        -56.4359794592842,
+        -24.24937608201846
+       ],
+       [
+        -56.43627436850431,
+        -24.24939575338253
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-20-7",
+    "Manzana": "20",
+    "Lote": "7",
+    "Superficie": "360,00",
+    "Lados": "11.99m x 30.02m x 11.99m x 30.02m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43628305038767,
+        -24.2492877615852
+       ],
+       [
+        -56.43627436850431,
+        -24.24939575338253
+       ],
+       [
+        -56.4359794592842,
+        -24.24937608201846
+       ],
+       [
+        -56.43598814141451,
+        -24.24926809024222
+       ],
+       [
+        -56.43628305038767,
+        -24.2492877615852
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-20-8",
+    "Manzana": "20",
+    "Lote": "8",
+    "Superficie": "360,00",
+    "Lados": "11.99m x 29.94m x 11.98m x 30.02m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43598814141451,
+        -24.24926809024222
+       ],
+       [
+        -56.4359794592842,
+        -24.24937608201846
+       ],
+       [
+        -56.43568530075834,
+        -24.24935641287091
+       ],
+       [
+        -56.43569323254447,
+        -24.24924841832922
+       ],
+       [
+        -56.43598814141451,
+        -24.24926809024222
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-20-9",
+    "Manzana": "20",
+    "Lote": "9",
+    "Superficie": "360,00",
+    "Lados": "11.98m x 30.02m x 11.99m x 29.94m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.4359794592842,
+        -24.24937608201846
+       ],
+       [
+        -56.43597152772914,
+        -24.24948407657756
+       ],
+       [
+        -56.43567661836508,
+        -24.2494644046238
+       ],
+       [
+        -56.43568530075834,
+        -24.24935641287091
+       ],
+       [
+        -56.4359794592842,
+        -24.24937608201846
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-21-1",
+    "Manzana": "21",
+    "Lote": "1",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43562287867209,
+        -24.25014881567772
+       ],
+       [
+        -56.43564421094442,
+        -24.24987849091344
+       ],
+       [
+        -56.4357620243952,
+        -24.24988649684595
+       ],
+       [
+        -56.43574069236982,
+        -24.25015682163101
+       ],
+       [
+        -56.43562287867209,
+        -24.25014881567772
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-21-2",
+    "Manzana": "21",
+    "Lote": "2",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43574069236982,
+        -24.25015682163101
+       ],
+       [
+        -56.4357620243952,
+        -24.24988649684595
+       ],
+       [
+        -56.43587983786271,
+        -24.24989450268748
+       ],
+       [
+        -56.43585850608428,
+        -24.25016482749332
+       ],
+       [
+        -56.43574069236982,
+        -24.25015682163101
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-21-3",
+    "Manzana": "21",
+    "Lote": "3",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 29.93m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43585850608428,
+        -24.25016482749332
+       ],
+       [
+        -56.43587983786271,
+        -24.24989450268748
+       ],
+       [
+        -56.43599765134695,
+        -24.24990250843803
+       ],
+       [
+        -56.43597632252665,
+        -24.25017214522391
+       ],
+       [
+        -56.43585850608428,
+        -24.25016482749332
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-21-4",
+    "Manzana": "21",
+    "Lote": "4",
+    "Superficie": "360,00",
+    "Lados": "29.93m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43597632252665,
+        -24.25017214522391
+       ],
+       [
+        -56.43599765134695,
+        -24.24990250843803
+       ],
+       [
+        -56.43611546755832,
+        -24.24990982605682
+       ],
+       [
+        -56.43609413627394,
+        -24.25018015090427
+       ],
+       [
+        -56.43597632252665,
+        -24.25017214522391
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-21-5",
+    "Manzana": "21",
+    "Lote": "5",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43609413627394,
+        -24.25018015090427
+       ],
+       [
+        -56.43611546755832,
+        -24.24990982605682
+       ],
+       [
+        -56.43623328107539,
+        -24.24991783162542
+       ],
+       [
+        -56.43621195003796,
+        -24.25018815649365
+       ],
+       [
+        -56.43609413627394,
+        -24.25018015090427
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-21-6",
+    "Manzana": "21",
+    "Lote": "6",
+    "Superficie": "480,00",
+    "Lados": "16.04m x 30.01m x 16.04m x 30.01m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43636953728616,
+        -24.25019837363296
+       ],
+       [
+        -56.43621195003796,
+        -24.25018815649365
+       ],
+       [
+        -56.43623328107539,
+        -24.24991783162542
+       ],
+       [
+        -56.43639086799315,
+        -24.24992804873692
+       ],
+       [
+        -56.43636953728616,
+        -24.25019837363296
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-21-7",
+    "Manzana": "21",
+    "Lote": "7",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43636953728616,
+        -24.25019837363296
+       ],
+       [
+        -56.43639086799315,
+        -24.24992804873692
+       ],
+       [
+        -56.43650868154888,
+        -24.24993605409286
+       ],
+       [
+        -56.43648735108884,
+        -24.25020637900969
+       ],
+       [
+        -56.43636953728616,
+        -24.25019837363296
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-21-8",
+    "Manzana": "21",
+    "Lote": "8",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43648735108884,
+        -24.25020637900969
+       ],
+       [
+        -56.43650868154888,
+        -24.24993605409286
+       ],
+       [
+        -56.43662649512134,
+        -24.24994405935783
+       ],
+       [
+        -56.43660516490825,
+        -24.25021438429544
+       ],
+       [
+        -56.43648735108884,
+        -24.25020637900969
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-21-9",
+    "Manzana": "21",
+    "Lote": "9",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 29.93m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43660516490825,
+        -24.25021438429544
+       ],
+       [
+        -56.43662649512134,
+        -24.24994405935783
+       ],
+       [
+        -56.43674430871052,
+        -24.24995206453183
+       ],
+       [
+        -56.43672298145156,
+        -24.25022170144937
+       ],
+       [
+        -56.43660516490825,
+        -24.25021438429544
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-21-10",
+    "Manzana": "21",
+    "Lote": "10",
+    "Superficie": "360,00",
+    "Lados": "29.93m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43672298145156,
+        -24.25022170144937
+       ],
+       [
+        -56.43674430871052,
+        -24.24995206453183
+       ],
+       [
+        -56.43686212502282,
+        -24.24995938157397
+       ],
+       [
+        -56.43684079530379,
+        -24.25022970655316
+       ],
+       [
+        -56.43672298145156,
+        -24.25022170144937
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-21-11",
+    "Manzana": "21",
+    "Lote": "11",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43684079530379,
+        -24.25022970655316
+       ],
+       [
+        -56.43686212502282,
+        -24.24995938157397
+       ],
+       [
+        -56.43697993864483,
+        -24.24996738656601
+       ],
+       [
+        -56.43695860917276,
+        -24.25023771156599
+       ],
+       [
+        -56.43684079530379,
+        -24.25022970655316
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-22-1",
+    "Manzana": "22",
+    "Lote": "1",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43640194246548,
+        -24.2497842871645
+       ],
+       [
+        -56.4364232730159,
+        -24.24951396224674
+       ],
+       [
+        -56.43654108619333,
+        -24.24952196757106
+       ],
+       [
+        -56.43651975588986,
+        -24.2497922925096
+       ],
+       [
+        -56.43640194246548,
+        -24.2497842871645
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-22-2",
+    "Manzana": "22",
+    "Lote": "2",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 29.93m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43651975588986,
+        -24.2497922925096
+       ],
+       [
+        -56.43654108619333,
+        -24.24952196757106
+       ],
+       [
+        -56.43665889938749,
+        -24.24952997280441
+       ],
+       [
+        -56.43663757203853,
+        -24.24979960972285
+       ],
+       [
+        -56.43651975588986,
+        -24.2497922925096
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-22-3",
+    "Manzana": "22",
+    "Lote": "3",
+    "Superficie": "360,00",
+    "Lados": "29.93m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43663757203853,
+        -24.24979960972285
+       ],
+       [
+        -56.43665889938749,
+        -24.24952997280441
+       ],
+       [
+        -56.43677671530516,
+        -24.24953728990587
+       ],
+       [
+        -56.43675538549574,
+        -24.249807614886
+       ],
+       [
+        -56.43663757203853,
+        -24.24979960972285
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-22-4",
+    "Manzana": "22",
+    "Lote": "4",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.01m x 11.99m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43675538549574,
+        -24.249807614886
+       ],
+       [
+        -56.43677671530516,
+        -24.24953728990587
+       ],
+       [
+        -56.43689452853214,
+        -24.24954529495727
+       ],
+       [
+        -56.43687319896966,
+        -24.24981561995816
+       ],
+       [
+        -56.43675538549574,
+        -24.249807614886
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-22-5",
+    "Manzana": "22",
+    "Lote": "5",
+    "Superficie": "360,00",
+    "Lados": "30.01m x 11.99m x 30.00m x 12.07m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43687319896966,
+        -24.24981561995816
+       ],
+       [
+        -56.43689452853214,
+        -24.24954529495727
+       ],
+       [
+        -56.43701234177584,
+        -24.24955329991769
+       ],
+       [
+        -56.43699176305434,
+        -24.24982362771954
+       ],
+       [
+        -56.43687319896966,
+        -24.24981561995816
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-22-6",
+    "Manzana": "22",
+    "Lote": "6",
+    "Superficie": "360,00",
+    "Lados": "11.99m x 29.94m x 11.98m x 30.02m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.4370210230506,
+        -24.24944530806924
+       ],
+       [
+        -56.43701234177584,
+        -24.24955329991769
+       ],
+       [
+        -56.43671818264053,
+        -24.24953363275726
+       ],
+       [
+        -56.43672611356995,
+        -24.24942563814842
+       ],
+       [
+        -56.4370210230506,
+        -24.24944530806924
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-22-7",
+    "Manzana": "22",
+    "Lote": "7",
+    "Superficie": "360,00",
+    "Lados": "11.99m x 30.02m x 11.99m x 30.02m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43702970430873,
+        -24.24933731621849
+       ],
+       [
+        -56.4370210230506,
+        -24.24944530806924
+       ],
+       [
+        -56.43672611356995,
+        -24.24942563814842
+       ],
+       [
+        -56.43673479507503,
+        -24.24931764631875
+       ],
+       [
+        -56.43702970430873,
+        -24.24933731621849
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-22-8",
+    "Manzana": "22",
+    "Lote": "8",
+    "Superficie": "360,00",
+    "Lados": "11.99m x 29.94m x 11.98m x 30.02m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43673479507503,
+        -24.24931764631875
+       ],
+       [
+        -56.43672611356995,
+        -24.24942563814842
+       ],
+       [
+        -56.43643195478393,
+        -24.24940597044042
+       ],
+       [
+        -56.43643988594444,
+        -24.24929797584898
+       ],
+       [
+        -56.43673479507503,
+        -24.24931764631875
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "ID": "111-22-9",
+    "Manzana": "22",
+    "Lote": "9",
+    "Superficie": "360,00",
+    "Lados": "11.98m x 30.02m x 11.99m x 29.94m",
+    "Estado": "Libre",
+    "Cuota": "0 Gs.",
+    "Total": "0 Gs.",
+    "Descuento": "50%",
+    "Contado": "0 Gs.",
+    "Entrega": null,
+    "FALSE": null,
+    "ID 3": null,
+    "field_11": null,
+    "✅ EXITO": null
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -56.43672611356995,
+        -24.24942563814842
+       ],
+       [
+        -56.43671818264053,
+        -24.24953363275726
+       ],
+       [
+        -56.4364232730159,
+        -24.24951396224674
+       ],
+       [
+        -56.43643195478393,
+        -24.24940597044042
+       ],
+       [
+        -56.43672611356995,
+        -24.24942563814842
+       ]
+      ]
+     ]
+    ]
+   }
   }
  ]
 };

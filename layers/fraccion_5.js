@@ -1628,6 +1628,21 @@ var json_fraccion_5 = {
           -25.37100354482753
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "FRACCION": "111",
+        "DISTRITO": "Liberación",
+        "DEPARTAMENTO": "San Pedro"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -56.43244273506333,
+          -24.24880686089523
+        ]
+      }
     }
      ]
 };
