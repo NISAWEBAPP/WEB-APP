@@ -565697,7 +565697,7 @@ var json_Combinado_3 = {
     "Lote": "4",
     "Superficie": "360.0000",
     "Lados": "12.02m x 29.96m x 12.02m x 29.96m",
-    "Estado": "Libre",
+    "Estado": "Vendido",
     "Cuota": "340.000 Gs.",
     "Total": "44.200.000 Gs.",
     "Descuento": "50%",
