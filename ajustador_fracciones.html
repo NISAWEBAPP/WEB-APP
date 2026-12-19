@@ -1,0 +1,1569 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ajustador Visual de Fracciones (NISA / PPIWEB)</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<style>
+  :root {
+    --bg: #0f172a;
+    --panel: #1e293b;
+    --panel-2: #273449;
+    --border: #334155;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --accent: #38bdf8;
+    --green: #22c55e;
+    --amber: #f59e0b;
+    --red: #ef4444;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--text); overflow: hidden; }
+  .app { display: flex; height: 100vh; width: 100vw; }
+
+  /* Sidebar */
+  .sidebar {
+    width: 370px; min-width: 340px; max-width: 420px;
+    background: var(--panel); border-right: 1px solid var(--border);
+    display: flex; flex-direction: column; z-index: 1000;
+  }
+  .sidebar-header {
+    padding: 14px 16px; border-bottom: 1px solid var(--border);
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+  }
+  .sidebar-header h1 { font-size: 16px; font-weight: 700; display: flex; align-items: center; gap: 8px; }
+  .sidebar-header p { font-size: 12px; color: var(--muted); margin-top: 3px; }
+  .badge {
+    display: inline-block; font-size: 11px; font-weight: 600;
+    padding: 2px 8px; border-radius: 999px; background: #0284c7; color: #fff;
+  }
+  .badge.ok { background: #16a34a; }
+  .badge.warn { background: #d97706; }
+
+  .sidebar-body { flex: 1; overflow-y: auto; padding: 12px 14px; display: flex; flex-direction: column; gap: 12px; }
+
+  .card {
+    background: var(--panel-2); border: 1px solid var(--border);
+    border-radius: 10px; padding: 11px 12px;
+  }
+  .card-title {
+    font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;
+    color: var(--accent); margin-bottom: 8px; display: flex; justify-content: space-between; align-items: center;
+  }
+
+  /* Dropzone */
+  .dropzone {
+    border: 1.5px dashed #475569; border-radius: 8px; padding: 10px;
+    text-align: center; background: rgba(15, 23, 42, 0.45); transition: 0.15s;
+  }
+  .dropzone.dragover { border-color: var(--accent); background: rgba(56, 189, 248, 0.12); }
+  .dropzone-btns { display: flex; gap: 6px; margin-top: 6px; }
+
+  /* Controls */
+  button, select, input[type="text"], input[type="number"] {
+    font-family: inherit; font-size: 12.5px; color: var(--text);
+  }
+  .btn {
+    border: 1px solid var(--border); background: #334155; color: var(--text);
+    padding: 7px 10px; border-radius: 7px; cursor: pointer; font-weight: 600;
+    transition: 0.12s; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  }
+  .btn:hover { background: #475569; }
+  .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+  .btn-primary { background: #0284c7; border-color: #0ea5e9; }
+  .btn-primary:hover { background: #0369a1; }
+  .btn-green { background: #16a34a; border-color: #22c55e; }
+  .btn-green:hover { background: #15803d; }
+  .btn-amber { background: #b45309; border-color: #f59e0b; }
+  .btn-amber:hover { background: #92400e; }
+  .btn-danger { background: #991b1b; border-color: #ef4444; }
+  .btn-danger:hover { background: #7f1d1d; }
+  .btn-sm { padding: 5px 8px; font-size: 12px; }
+  .btn-full { width: 100%; }
+
+  select, input[type="text"], input[type="number"] {
+    width: 100%; padding: 7px 9px; border-radius: 7px;
+    border: 1px solid var(--border); background: #0f172a; outline: none;
+  }
+  select:focus, input:focus { border-color: var(--accent); }
+
+  /* Mode tabs */
+  .mode-group { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+  .mode-btn {
+    padding: 8px 6px; border-radius: 7px; border: 1px solid var(--border);
+    background: #0f172a; color: var(--muted); cursor: pointer; font-weight: 600; font-size: 12px;
+    text-align: center;
+  }
+  .mode-btn.active { background: #0284c7; border-color: #38bdf8; color: #fff; }
+
+  /* D-pad */
+  .dpad-wrap { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 8px; }
+  .dpad {
+    display: grid; grid-template-columns: 38px 38px 38px; grid-template-rows: 34px 34px 34px; gap: 4px;
+  }
+  .dpad button {
+    border: 1px solid var(--border); background: #334155; color: #fff;
+    border-radius: 6px; font-size: 15px; font-weight: 700; cursor: pointer;
+  }
+  .dpad button:hover { background: #0284c7; }
+  .dpad .center-btn { font-size: 11px; background: #1e293b; color: var(--muted); }
+  .step-col { flex: 1; display: flex; flex-direction: column; gap: 6px; }
+  .step-pills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; }
+  .pill {
+    padding: 4px 2px; border-radius: 6px; border: 1px solid var(--border);
+    background: #0f172a; color: var(--muted); font-size: 11px; font-weight: 600; cursor: pointer; text-align: center;
+  }
+  .pill.active { background: #0ea5e9; color: #0f172a; border-color: #38bdf8; }
+
+  /* Rotation & sliders */
+  .row { display: flex; align-items: center; gap: 6px; }
+  .row-between { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+  input[type="range"] { width: 100%; accent-color: var(--accent); cursor: pointer; }
+  .rot-btns { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; margin-top: 6px; }
+
+  /* Stats grid */
+  .stats {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 6px;
+    background: #0f172a; border-radius: 7px; padding: 8px; border: 1px solid var(--border);
+    font-size: 11.5px;
+  }
+  .stat-item span { display: block; color: var(--muted); font-size: 10.5px; }
+  .stat-item strong { color: #e2e8f0; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+
+  /* File list */
+  .file-tags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
+  .file-tag {
+    font-size: 10.5px; padding: 2px 6px; border-radius: 4px;
+    background: #0f172a; border: 1px solid #334155; color: #94a3b8;
+  }
+  .file-tag.loaded { border-color: #22c55e; color: #86efac; }
+
+  /* Checkboxes */
+  .chk-row { display: flex; align-items: center; gap: 7px; font-size: 12px; color: #cbd5e1; cursor: pointer; margin-top: 5px; }
+  .chk-row input { width: auto; accent-color: var(--accent); cursor: pointer; }
+
+  /* Map */
+  .map-wrap { flex: 1; position: relative; height: 100%; }
+  #map { width: 100%; height: 100%; background: #0b1220; }
+  .map-wrap.drag-active #map { cursor: grab; }
+  .map-wrap.dragging #map { cursor: grabbing !important; }
+
+  /* Floating HUD on map */
+  .map-hud {
+    position: absolute; top: 12px; right: 12px; z-index: 900;
+    display: flex; flex-direction: column; gap: 8px; align-items: flex-end; pointer-events: none;
+  }
+  .hud-box {
+    pointer-events: auto;
+    background: rgba(15, 23, 42, 0.9); backdrop-filter: blur(6px);
+    border: 1px solid var(--border); border-radius: 9px; padding: 8px 11px;
+    font-size: 12px; color: var(--text); box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+  }
+  .basemap-btns { display: flex; gap: 4px; }
+  .basemap-btns button {
+    padding: 4px 8px; font-size: 11px; border-radius: 6px;
+    border: 1px solid var(--border); background: #1e293b; color: var(--muted); cursor: pointer; font-weight: 600;
+  }
+  .basemap-btns button.active { background: #0284c7; color: #fff; border-color: #38bdf8; }
+
+  .hint-bar {
+    position: absolute; bottom: 14px; left: 50%; transform: translateX(-50%); z-index: 900;
+    background: rgba(15, 23, 42, 0.92); border: 1px solid #38bdf8; border-radius: 999px;
+    padding: 7px 16px; font-size: 12px; color: #e0f2fe; pointer-events: none;
+    box-shadow: 0 6px 24px rgba(0,0,0,0.45); white-space: nowrap;
+  }
+
+  /* Lot & label tooltips */
+  .lot-label {
+    background: transparent !important; border: none !important; box-shadow: none !important;
+    color: #fff; font-weight: 700; font-size: 10px;
+    text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000;
+    pointer-events: none;
+  }
+  .frac-pin {
+    background: rgba(15, 23, 42, 0.92); color: #fff; border: 2px solid #38bdf8;
+    border-radius: 6px; padding: 3px 8px; font-weight: 700; font-size: 11px;
+    white-space: nowrap; box-shadow: 0 3px 12px rgba(0,0,0,0.6);
+    transform: translate(-50%, -50%);
+  }
+  .frac-pin.label-mode { border-color: #f59e0b; background: rgba(120, 53, 15, 0.95); }
+
+  /* Toast */
+  .toast {
+    position: fixed; bottom: 20px; right: 20px; z-index: 2000;
+    background: #16a34a; color: #fff; padding: 10px 16px; border-radius: 8px;
+    font-size: 13px; font-weight: 600; box-shadow: 0 8px 25px rgba(0,0,0,0.45);
+    opacity: 0; transform: translateY(10px); transition: 0.2s; pointer-events: none;
+  }
+  .toast.show { opacity: 1; transform: translateY(0); }
+  .toast.err { background: #dc2626; }
+
+  .small-note { font-size: 11px; color: var(--muted); line-height: 1.35; margin-top: 4px; }
+</style>
+</head>
+<body>
+<div class="app">
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <h1>
+        Ajustador Visual de Fracciones
+        <span id="repoBadge" class="badge">Sin cargar</span>
+      </h1>
+      <p>Compatible con <b>NISA (WEB-APP)</b> y <b>PPIWEB</b> — arrastrá, rotá y exportá sin QGIS.</p>
+    </div>
+
+    <div class="sidebar-body">
+      <!-- 1. LOAD LAYERS -->
+      <div class="card">
+        <div class="card-title">
+          <span>1. Cargar carpeta layers/</span>
+          <span id="modBadge" class="badge warn" style="display:none;">0 modificadas</span>
+        </div>
+        <div id="dropzone" class="dropzone">
+          <div style="font-size:12px; color:#cbd5e1;">Arrastrá tus archivos <b>.js</b> acá o elegí la carpeta <b>layers/</b></div>
+          <div class="dropzone-btns">
+            <button class="btn btn-primary btn-sm" style="flex:1;" onclick="document.getElementById('dirInput').click()">Elegir carpeta layers/</button>
+            <button class="btn btn-sm" style="flex:1;" onclick="document.getElementById('filesInput').click()">Elegir archivos .js</button>
+          </div>
+          <input id="dirInput" type="file" webkitdirectory directory multiple style="display:none" />
+          <input id="filesInput" type="file" multiple accept=".js" style="display:none" />
+          <div id="fileTags" class="file-tags"></div>
+        </div>
+      </div>
+
+      <!-- 2. SELECT FRACTION -->
+      <div class="card">
+        <div class="card-title">
+          <span>2. Seleccionar Fracción</span>
+          <span id="lotCountLbl" style="color:var(--muted); font-weight:600;">—</span>
+        </div>
+        <input id="searchFrac" type="text" placeholder="Buscar por código o nombre (ej: 31, Villa Beatriz, 58)..." style="margin-bottom:6px;" />
+        <select id="fracSelect" disabled>
+          <option value="">— Primero cargá la carpeta layers/ —</option>
+        </select>
+        <div class="row" style="margin-top:7px;">
+          <button id="btnZoom" class="btn btn-sm" style="flex:1;" disabled>Enfocar fracción</button>
+          <button id="btnReset" class="btn btn-danger btn-sm" style="flex:1;" disabled>Restablecer</button>
+        </div>
+      </div>
+
+      <!-- 3. MOVE & NUDGE -->
+      <div class="card">
+        <div class="card-title">
+          <span>3. Mover y Empujar (Nudge)</span>
+        </div>
+        <div class="mode-group">
+          <button id="modeWhole" class="mode-btn active" onclick="setMoveMode('whole')">Fracción completa</button>
+          <button id="modeLabel" class="mode-btn" onclick="setMoveMode('label')">Solo etiqueta (Pin)</button>
+        </div>
+
+        <label class="chk-row" style="margin-top:8px;">
+          <input id="chkDrag" type="checkbox" checked />
+          <span><b>Arrastrar con mouse</b> sobre el polígono (desmarcar para mover el mapa libremente)</span>
+        </label>
+
+        <div class="dpad-wrap">
+          <div class="dpad">
+            <div></div>
+            <button title="Norte (Flecha Arriba)" onclick="nudge(0, 1)">↑</button>
+            <div></div>
+            <button title="Oeste (Flecha Izquierda)" onclick="nudge(-1, 0)">←</button>
+            <button class="center-btn" title="Paso actual" id="dpadCenter">1m</button>
+            <button title="Este (Flecha Derecha)" onclick="nudge(1, 0)">→</button>
+            <div></div>
+            <button title="Sur (Flecha Abajo)" onclick="nudge(0, -1)">↓</button>
+            <div></div>
+          </div>
+          <div class="step-col">
+            <div style="font-size:11px; color:var(--muted); font-weight:600;">Paso por toque / flecha:</div>
+            <div class="step-pills" id="stepPills">
+              <button class="pill" data-step="0.2">0.2 m</button>
+              <button class="pill" data-step="0.5">0.5 m</button>
+              <button class="pill active" data-step="1">1 m</button>
+              <button class="pill" data-step="2">2 m</button>
+              <button class="pill" data-step="5">5 m</button>
+              <button class="pill" data-step="10">10 m</button>
+            </div>
+            <div class="small-note">Teclado: <b>↑ ↓ ← →</b> (Shift = 5×, Alt = 0.2×)</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. ROTATION & VISUAL -->
+      <div class="card">
+        <div class="card-title">
+          <span>4. Rotación y Visualización</span>
+          <span id="rotLbl" style="color:#f8fafc;">0.00°</span>
+        </div>
+        <input id="rotSlider" type="range" min="-25" max="25" step="0.1" value="0" disabled />
+        <div class="rot-btns">
+          <button class="btn btn-sm" onclick="nudgeRot(-1)">-1°</button>
+          <button class="btn btn-sm" onclick="nudgeRot(-0.1)">-0.1°</button>
+          <button class="btn btn-sm" onclick="setRot(0)">0°</button>
+          <button class="btn btn-sm" onclick="nudgeRot(0.1)">+0.1°</button>
+          <button class="btn btn-sm" onclick="nudgeRot(1)">+1°</button>
+        </div>
+
+        <div class="row-between" style="margin-top:10px; font-size:12px;">
+          <span style="color:var(--muted);">Opacidad polígonos:</span>
+          <span id="opacLbl">45%</span>
+        </div>
+        <input id="opacSlider" type="range" min="10" max="90" step="5" value="45" />
+
+        <label class="chk-row">
+          <input id="chkGhost" type="checkbox" checked />
+          <span>Mostrar posición original (contorno fantasma)</span>
+        </label>
+        <label class="chk-row">
+          <input id="chkLabels" type="checkbox" checked />
+          <span>Mostrar números de lotes</span>
+        </label>
+        <label class="chk-row">
+          <input id="chkOtherFracs" type="checkbox" checked />
+          <span>Mostrar fracciones vecinas (referencia)</span>
+        </label>
+      </div>
+
+      <!-- 5. METRICS & EXPORT -->
+      <div class="card">
+        <div class="card-title">
+          <span>5. Resumen y Guardar</span>
+        </div>
+        <div class="stats">
+          <div class="stat-item"><span>Δ Este / Oeste</span><strong id="stDx">0.00 m</strong></div>
+          <div class="stat-item"><span>Δ Norte / Sur</span><strong id="stDy">0.00 m</strong></div>
+          <div class="stat-item"><span>Rotación</span><strong id="stRot">0.00°</strong></div>
+          <div class="stat-item"><span>Pin etiqueta</span><strong id="stPin">—</strong></div>
+        </div>
+
+        <div style="display:flex; flex-direction:column; gap:6px; margin-top:10px;">
+          <button id="btnDownloadPy" class="btn btn-green btn-full" disabled>
+            Descargar aplicar_ajuste.py (Recomendado)
+          </button>
+          <button id="btnDownloadJs" class="btn btn-primary btn-full" disabled>
+            Descargar archivos .js actualizados
+          </button>
+          <button id="btnCopyCoords" class="btn btn-sm btn-full" disabled>
+            Copiar desplazamiento / coordenada del Pin
+          </button>
+        </div>
+        <div class="small-note">
+          <b>aplicar_ajuste.py</b> actualiza directo tu carpeta <code>layers/</code> con copias <code>.bak</code> (sin mover archivos a mano desde Descargas).
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- MAP -->
+  <main class="map-wrap" id="mapWrap">
+    <div id="map"></div>
+    <div class="map-hud">
+      <div class="hud-box">
+        <div class="basemap-btns" id="basemapBtns">
+          <button class="active" data-bm="ghyb">Google Híbrido</button>
+          <button data-bm="gsat">Google Satélite</button>
+          <button data-bm="esri">Esri Satélite</button>
+          <button data-bm="osm">Calles OSM</button>
+        </div>
+      </div>
+    </div>
+    <div id="hintBar" class="hint-bar">Cargá la carpeta <b>layers/</b> para comenzar a ajustar fracciones.</div>
+  </main>
+</div>
+
+<div id="toast" class="toast"></div>
+
+<script>
+// ============================================================================
+// CONSTANTS & STATE
+// ============================================================================
+const M_PER_DEG_LAT = 110780.0;
+
+const state = {
+  repoType: null, // 'NISA' | 'PPIWEB' | 'CUSTOM'
+  // Loaded layer records keyed by canonical role:
+  // roles: 'combinado', 'manzanas', 'perimetro', 'fraccion_pt', 'nombre_pt', 'copiar_pt'
+  layers: {},
+  // Parsed fractions index: code -> { code, name, lotIdxs, mzIdxs, perimIdxs, f5Idxs, n6Idxs, c4Idxs, origPivot, origLabel }
+  fractions: {},
+  fractionList: [],
+  activeCode: null,
+  // Pending transforms per fraction code:
+  // code -> { dx: 0, dy: 0, rot: 0, labelDx: 0, labelDy: 0 }
+  transforms: {},
+  moveMode: 'whole', // 'whole' | 'label'
+  stepMeters: 1,
+  opacity: 0.45,
+  isDragging: false,
+  dragStartLatLng: null,
+  dragStartTransform: null,
+};
+
+// ============================================================================
+// MAP INITIALIZATION
+// ============================================================================
+const map = L.map('map', {
+  center: [-25.28, -57.25],
+  zoom: 11,
+  maxZoom: 21,
+  zoomControl: true,
+});
+
+const basemaps = {
+  ghyb: L.tileLayer('https://mt{s}.google.com/vt/lyrs=y&x={x}&y={y}&z={z}', {
+    subdomains: ['0', '1', '2', '3'], maxZoom: 21, maxNativeZoom: 20, attribution: 'Google Hybrid'
+  }),
+  gsat: L.tileLayer('https://mt{s}.google.com/vt/lyrs=s&x={x}&y={y}&z={z}', {
+    subdomains: ['0', '1', '2', '3'], maxZoom: 21, maxNativeZoom: 20, attribution: 'Google Satellite'
+  }),
+  esri: L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
+    maxZoom: 21, maxNativeZoom: 19, attribution: 'Esri World Imagery'
+  }),
+  osm: L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    maxZoom: 21, maxNativeZoom: 19, attribution: 'OpenStreetMap'
+  }),
+};
+let currentBasemap = basemaps.ghyb.addTo(map);
+
+const grpNeighbors = L.layerGroup().addTo(map);
+const grpGhost = L.layerGroup().addTo(map);
+const grpActive = L.layerGroup().addTo(map);
+const grpLabels = L.layerGroup().addTo(map);
+const grpPin = L.layerGroup().addTo(map);
+
+// ============================================================================
+// UTILITIES
+// ============================================================================
+function showToast(msg, isErr = false) {
+  const el = document.getElementById('toast');
+  el.textContent = msg;
+  el.className = 'toast show' + (isErr ? ' err' : '');
+  clearTimeout(showToast._t);
+  showToast._t = setTimeout(() => el.classList.remove('show'), 3200);
+}
+
+function mPerDegLon(lat) {
+  return 111320.0 * Math.cos((lat * Math.PI) / 180.0);
+}
+
+function parseJsGeoJson(text, filename) {
+  const m = text.match(/^\s*(?:var|let|const)\s+([A-Za-z0-9_$]+)\s*=\s*/);
+  const varName = m ? m[1] : null;
+  const iStart = text.indexOf('{');
+  const iEnd = text.lastIndexOf('}');
+  if (iStart === -1 || iEnd === -1) throw new Error(`No se encontró objeto GeoJSON en ${filename}`);
+  const prefix = text.slice(0, iStart);
+  const suffix = text.slice(iEnd + 1);
+  const body = text.slice(iStart, iEnd + 1);
+  let data;
+  try {
+    data = JSON.parse(body);
+  } catch (_) {
+    // Handles unquoted JS keys and trailing commas (qgis2web format)
+    data = new Function('return (' + body + ')')();
+  }
+  return { filename, varName, prefix, suffix, data, origData: structuredClone(data) };
+}
+
+function detectRole(filename) {
+  const low = filename.toLowerCase();
+  if (low.includes('combinado')) return 'combinado';
+  if (low.includes('manzanas')) return 'manzanas';
+  if (low === 'f_0.js' || low === 'fraccion_0.js') return 'perimetro';
+  if (low.includes('nombrefraccion')) return 'nombre_pt';
+  if (low.includes('copiar')) return 'copiar_pt';
+  if (low === 'fraccion_5.js') return 'fraccion_pt';
+  return null;
+}
+
+function collectPoints(coords, out) {
+  if (!coords || !coords.length) return;
+  if (typeof coords[0] === 'number') {
+    out.push([coords[0], coords[1]]);
+  } else {
+    for (let i = 0; i < coords.length; i++) collectPoints(coords[i], out);
+  }
+}
+
+function geomCentroid(geom) {
+  if (!geom || !geom.coordinates) return null;
+  const pts = [];
+  collectPoints(geom.coordinates, pts);
+  if (!pts.length) return null;
+  let sx = 0, sy = 0;
+  for (const p of pts) { sx += p[0]; sy += p[1]; }
+  return [sx / pts.length, sy / pts.length];
+}
+
+function pointInRing(pt, ring) {
+  let inside = false;
+  const x = pt[0], y = pt[1];
+  for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+    const xi = ring[i][0], yi = ring[i][1];
+    const xj = ring[j][0], yj = ring[j][1];
+    const intersect = ((yi > y) !== (yj > y)) && (x < ((xj - xi) * (y - yi)) / ((yj - yi) || 1e-15) + xi);
+    if (intersect) inside = !inside;
+  }
+  return inside;
+}
+
+function pointInGeom(pt, geom) {
+  if (!geom || !geom.coordinates || !geom.coordinates.length) return false;
+  if (geom.type === 'Polygon') {
+    return geom.coordinates[0] && pointInRing(pt, geom.coordinates[0]);
+  }
+  if (geom.type === 'MultiPolygon') {
+    for (const poly of geom.coordinates) {
+      if (poly && poly[0] && pointInRing(pt, poly[0])) return true;
+    }
+  }
+  return false;
+}
+
+function transformPoint(pt, pivot, dx, dy, rotDeg) {
+  const lon0 = pivot[0], lat0 = pivot[1];
+  const mLon = mPerDegLon(lat0);
+  const x = (pt[0] - lon0) * mLon;
+  const y = (pt[1] - lat0) * M_PER_DEG_LAT;
+  const rad = (-rotDeg * Math.PI) / 180.0; // clockwise positive
+  const c = Math.cos(rad), s = Math.sin(rad);
+  const xr = x * c - y * s;
+  const yr = x * s + y * c;
+  return [
+    Number((lon0 + (xr + dx) / mLon).toFixed(15)),
+    Number((lat0 + (yr + dy) / M_PER_DEG_LAT).toFixed(15)),
+  ];
+}
+
+function transformCoords(coords, pivot, dx, dy, rotDeg) {
+  if (!coords || !coords.length) return coords;
+  if (typeof coords[0] === 'number') {
+    return transformPoint(coords, pivot, dx, dy, rotDeg);
+  }
+  return coords.map(c => transformCoords(c, pivot, dx, dy, rotDeg));
+}
+
+function getTransform(code) {
+  if (!state.transforms[code]) {
+    state.transforms[code] = { dx: 0, dy: 0, rot: 0, labelDx: 0, labelDy: 0 };
+  }
+  return state.transforms[code];
+}
+
+function isModified(code) {
+  const t = state.transforms[code];
+  if (!t) return false;
+  return Math.abs(t.dx) > 1e-4 || Math.abs(t.dy) > 1e-4 || Math.abs(t.rot) > 1e-4 || Math.abs(t.labelDx) > 1e-4 || Math.abs(t.labelDy) > 1e-4;
+}
+
+function getColorByEstado(estado) {
+  const e = String(estado || '').toLowerCase();
+  if (e.includes('libre')) return '#22c55e';
+  if (e.includes('vendido')) return '#2563eb';
+  if (e.includes('cancelado') || e.includes('anulado')) return '#dc2626';
+  if (e.includes('reserva')) return '#f59e0b';
+  if (e.includes('plaza')) return '#10b981';
+  if (e.includes('edificio')) return '#0284c7';
+  return '#64748b';
+}
+
+// ============================================================================
+// LOADING FILES (MANUAL FOLDER / DRAG-DROP / AUTO-LOAD FROM ./layers/)
+// ============================================================================
+async function loadFileList(fileList) {
+  const files = Array.from(fileList).filter(f => f.name.toLowerCase().endsWith('.js'));
+  if (!files.length) {
+    showToast('No se encontraron archivos .js en la selección.', true);
+    return;
+  }
+  state.layers = {};
+  let loadedCount = 0;
+  for (const f of files) {
+    const role = detectRole(f.name);
+    if (!role) continue;
+    try {
+      const txt = await f.text();
+      state.layers[role] = parseJsGeoJson(txt, f.name);
+      loadedCount++;
+    } catch (err) {
+      console.error(err);
+      showToast(`Error leyendo ${f.name}: ${err.message}`, true);
+    }
+  }
+  if (!state.layers.combinado) {
+    showToast('Falta el archivo Combinado_3.js / COMBINADO_3.js en esa carpeta.', true);
+    return;
+  }
+  finalizeLoadedLayers(loadedCount);
+}
+
+// Try auto-loading ./layers/*.js when HTML is placed in repo root
+async function tryAutoLoadFromLocal() {
+  const groups = [
+    { role: 'combinado', attempts: [
+      { file: 'Combinado_3.js', vars: [['json_Combinado_3', 'Combinado_3.js'], ['json_COMBINADO_3', 'COMBINADO_3.js']] },
+      { file: 'COMBINADO_3.js', vars: [['json_COMBINADO_3', 'COMBINADO_3.js'], ['json_Combinado_3', 'Combinado_3.js']] },
+    ]},
+    { role: 'manzanas', attempts: [
+      { file: 'MANZANAS_7.js', vars: [['json_MANZANAS_7', 'MANZANAS_7.js']] },
+      { file: 'MANZANAS_4.js', vars: [['json_MANZANAS_4', 'MANZANAS_4.js']] },
+    ]},
+    { role: 'perimetro', attempts: [
+      { file: 'FRACCION_0.js', vars: [['json_FRACCION_0', 'FRACCION_0.js']] },
+      { file: 'F_0.js', vars: [['json_F_0', 'F_0.js']] },
+    ]},
+    { role: 'fraccion_pt', attempts: [
+      { file: 'fraccion_5.js', vars: [['json_fraccion_5', 'fraccion_5.js'], ['json_FRACCION_5', 'FRACCION_5.js']] },
+      { file: 'FRACCION_5.js', vars: [['json_FRACCION_5', 'FRACCION_5.js'], ['json_fraccion_5', 'fraccion_5.js']] },
+    ]},
+    { role: 'copiar_pt', attempts: [
+      { file: 'FRACCIONcopiar_4.js', vars: [['json_FRACCIONcopiar_4', 'FRACCIONcopiar_4.js']] },
+    ]},
+    { role: 'nombre_pt', attempts: [
+      { file: 'NOMBREFRACCION_6.js', vars: [['json_NOMBREFRACCION_6', 'NOMBREFRACCION_6.js']] },
+    ]},
+  ];
+
+  const loadScript = (src) => new Promise((resolve) => {
+    const s = document.createElement('script');
+    s.src = src;
+    s.onload = () => resolve(true);
+    s.onerror = () => resolve(false);
+    document.head.appendChild(s);
+  });
+
+  const foundRoles = {};
+  for (const g of groups) {
+    for (const att of g.attempts) {
+      if (foundRoles[g.role]) break;
+      const ok = await loadScript('./layers/' + att.file);
+      if (!ok) continue;
+      for (const [vName, realFile] of att.vars) {
+        if (window[vName]) {
+          foundRoles[g.role] = {
+            filename: realFile,
+            varName: vName,
+            prefix: `var ${vName} = `,
+            suffix: ';\n',
+            data: structuredClone(window[vName]),
+            origData: structuredClone(window[vName]),
+          };
+          break;
+        }
+      }
+    }
+  }
+  if (foundRoles.combinado) {
+    state.layers = foundRoles;
+    finalizeLoadedLayers(Object.keys(foundRoles).length);
+    showToast('Capas detectadas automáticamente desde ./layers/!');
+  }
+}
+
+function finalizeLoadedLayers(count) {
+  // Identify repo type
+  if (state.layers.perimetro && state.layers.perimetro.filename.toLowerCase() === 'f_0.js') {
+    state.repoType = 'PPIWEB';
+  } else if (state.layers.copiar_pt || (state.layers.manzanas && state.layers.manzanas.filename.includes('7'))) {
+    state.repoType = 'NISA';
+  } else {
+    state.repoType = 'WEB-MAP';
+  }
+
+  const badge = document.getElementById('repoBadge');
+  badge.textContent = `${state.repoType} (${count} capas)`;
+  badge.className = 'badge ok';
+
+  // Show loaded tags
+  const tagsEl = document.getElementById('fileTags');
+  tagsEl.innerHTML = '';
+  for (const role of ['combinado', 'manzanas', 'perimetro', 'fraccion_pt', 'nombre_pt', 'copiar_pt']) {
+    if (state.layers[role]) {
+      const span = document.createElement('span');
+      span.className = 'file-tag loaded';
+      span.textContent = state.layers[role].filename;
+      tagsEl.appendChild(span);
+    }
+  }
+
+  buildFractionIndex();
+  populateFractionDropdown();
+  document.getElementById('fracSelect').disabled = false;
+  document.getElementById('hintBar').innerHTML = 'Elegí una fracción en el panel izquierdo para comenzar a moverla o rotarla.';
+}
+
+function buildFractionIndex() {
+  state.fractions = {};
+  state.transforms = {};
+
+  const combFeats = state.layers.combinado.origData.features || [];
+  const lotCentroidsByCode = {};
+
+  // 1. Group lots by fraction code prefix (e.g. "31-1-1" -> "31")
+  combFeats.forEach((ft, idx) => {
+    const id = String((ft.properties && ft.properties.ID) || '').trim();
+    const m = id.match(/^(\d+)-/);
+    if (!m) return;
+    const code = m[1];
+    if (!state.fractions[code]) {
+      state.fractions[code] = {
+        code,
+        name: `Fracción ${code}`,
+        lotIdxs: [],
+        mzIdxs: [],
+        perimIdxs: [],
+        f5Idxs: [],
+        n6Idxs: [],
+        c4Idxs: [],
+        origPivot: null,
+        origLabel: null,
+      };
+      lotCentroidsByCode[code] = [];
+    }
+    state.fractions[code].lotIdxs.push(idx);
+    const c = geomCentroid(ft.geometry);
+    if (c) lotCentroidsByCode[code].push(c);
+  });
+
+  // Compute each fraction's pivot (mean of its lot centroids)
+  for (const code of Object.keys(state.fractions)) {
+    const cs = lotCentroidsByCode[code];
+    if (cs.length) {
+      let sx = 0, sy = 0;
+      for (const p of cs) { sx += p[0]; sy += p[1]; }
+      state.fractions[code].origPivot = [sx / cs.length, sy / cs.length];
+    }
+  }
+
+  // 2. Match FRACCION_5 / fraccion_5 points strictly by properties.FRACCION
+  if (state.layers.fraccion_pt) {
+    (state.layers.fraccion_pt.origData.features || []).forEach((ft, idx) => {
+      const code = String((ft.properties && ft.properties.FRACCION) || '').trim();
+      if (state.fractions[code]) {
+        state.fractions[code].f5Idxs.push(idx);
+        const c = geomCentroid(ft.geometry);
+        if (c && !state.fractions[code].origLabel) state.fractions[code].origLabel = c;
+      }
+    });
+  }
+
+  // 3. Match FRACCIONcopiar_4 (NISA) strictly by properties.FRACCION
+  if (state.layers.copiar_pt) {
+    (state.layers.copiar_pt.origData.features || []).forEach((ft, idx) => {
+      const code = String((ft.properties && ft.properties.FRACCION) || '').trim();
+      if (state.fractions[code]) {
+        state.fractions[code].c4Idxs.push(idx);
+        const nm = ft.properties['FRACCIONES_Código - Nombre de Fracción'];
+        if (nm) state.fractions[code].name = String(nm);
+        const c = geomCentroid(ft.geometry);
+        if (c && !state.fractions[code].origLabel) state.fractions[code].origLabel = c;
+      }
+    });
+  }
+
+  // 4. Match Perimeters (F_0 / FRACCION_0) by code prefix OR containing majority of lots
+  if (state.layers.perimetro) {
+    const pFeats = state.layers.perimetro.origData.features || [];
+    const matchedCodes = new Set();
+    pFeats.forEach((ft, idx) => {
+      const props = ft.properties || {};
+      const label = String(props.F || props['FRACCIONES_Código - Nombre de Fracción'] || '').trim();
+      const m = label.match(/^(\d+)\s*-/);
+      if (m && state.fractions[m[1]] && !matchedCodes.has(m[1])) {
+        // Double check it's near the fraction (prevents typos like 46-RES MARIA Y JOSE II on 47)
+        const pc = geomCentroid(ft.geometry);
+        const fc = state.fractions[m[1]].origPivot;
+        if (pc && fc && Math.hypot(pc[0] - fc[0], pc[1] - fc[1]) < 0.015) {
+          state.fractions[m[1]].perimIdxs.push(idx);
+          state.fractions[m[1]].name = label;
+          matchedCodes.add(m[1]);
+        }
+      }
+    });
+    // Spatial fallback for any remaining unmatched fractions
+    for (const code of Object.keys(state.fractions)) {
+      if (state.fractions[code].perimIdxs.length) continue;
+      const cs = lotCentroidsByCode[code];
+      if (!cs.length) continue;
+      let bestIdx = -1, bestHits = 0;
+      pFeats.forEach((ft, idx) => {
+        let hits = 0;
+        for (const pt of cs) { if (pointInGeom(pt, ft.geometry)) hits++; }
+        if (hits > bestHits) { bestHits = hits; bestIdx = idx; }
+      });
+      if (bestIdx !== -1 && bestHits >= Math.max(1, cs.length * 0.4)) {
+        state.fractions[code].perimIdxs.push(bestIdx);
+        const props = pFeats[bestIdx].properties || {};
+        const label = String(props.F || props['FRACCIONES_Código - Nombre de Fracción'] || '').trim();
+        if (label && state.fractions[code].name.startsWith('Fracción ')) {
+          state.fractions[code].name = label;
+        }
+      }
+    }
+  }
+
+  // 5. Match NOMBREFRACCION_6 by code prefix OR nearest to FRACCION_5 / pivot
+  if (state.layers.nombre_pt) {
+    const nFeats = state.layers.nombre_pt.origData.features || [];
+    const usedN6 = new Set();
+    // Pass 1: explicit code prefix in NAME
+    nFeats.forEach((ft, idx) => {
+      const nm = String((ft.properties && ft.properties.NAME) || '').trim();
+      const m = nm.match(/^(\d+)\s*-/);
+      if (m && state.fractions[m[1]]) {
+        state.fractions[m[1]].n6Idxs.push(idx);
+        usedN6.add(idx);
+        if (state.fractions[m[1]].name.startsWith('Fracción ')) state.fractions[m[1]].name = nm;
+        const c = geomCentroid(ft.geometry);
+        if (c && !state.fractions[m[1]].origLabel) state.fractions[m[1]].origLabel = c;
+      }
+    });
+    // Pass 2: spatial nearest match to FRACCION_5 point (or pivot) for remaining points
+    nFeats.forEach((ft, idx) => {
+      if (usedN6.has(idx)) return;
+      const pt = geomCentroid(ft.geometry);
+      if (!pt) return;
+      let bestCode = null, bestDist = 0.005; // ~500m max
+      for (const code of Object.keys(state.fractions)) {
+        const ref = state.fractions[code].origLabel || state.fractions[code].origPivot;
+        if (!ref) continue;
+        const d = Math.hypot(pt[0] - ref[0], pt[1] - ref[1]);
+        if (d < bestDist) { bestDist = d; bestCode = code; }
+      }
+      if (bestCode) {
+        state.fractions[bestCode].n6Idxs.push(idx);
+        const nm = String((ft.properties && ft.properties.NAME) || '').trim();
+        if (nm && state.fractions[bestCode].name.startsWith('Fracción ')) {
+          state.fractions[bestCode].name = `${bestCode}- ${nm}`;
+        }
+        if (!state.fractions[bestCode].origLabel) state.fractions[bestCode].origLabel = pt;
+      }
+    });
+  }
+
+  // 6. Match MANZANAS strictly by point-in-polygon against lot centroids!
+  if (state.layers.manzanas) {
+    const mFeats = state.layers.manzanas.origData.features || [];
+    // Build fast list of (code, [centroids], bbox)
+    const fracMeta = Object.values(state.fractions).map(fr => {
+      const cs = lotCentroidsByCode[fr.code] || [];
+      let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
+      for (const p of cs) {
+        if (p[0] < minX) minX = p[0]; if (p[0] > maxX) maxX = p[0];
+        if (p[1] < minY) minY = p[1]; if (p[1] > maxY) maxY = p[1];
+      }
+      return { code: fr.code, cs, minX: minX - 0.002, minY: minY - 0.002, maxX: maxX + 0.002, maxY: maxY + 0.002 };
+    });
+
+    mFeats.forEach((ft, idx) => {
+      const mc = geomCentroid(ft.geometry);
+      if (!mc) return;
+      let bestCode = null, bestHits = 0;
+      for (const fm of fracMeta) {
+        if (mc[0] < fm.minX || mc[0] > fm.maxX || mc[1] < fm.minY || mc[1] > fm.maxY) continue;
+        let hits = 0;
+        for (const pt of fm.cs) {
+          if (pointInGeom(pt, ft.geometry)) hits++;
+        }
+        if (hits > bestHits) { bestHits = hits; bestCode = fm.code; }
+      }
+      if (bestCode) {
+        state.fractions[bestCode].mzIdxs.push(idx);
+      }
+    });
+  }
+
+  // Fallback label coordinate if none found
+  for (const fr of Object.values(state.fractions)) {
+    if (!fr.origLabel) fr.origLabel = fr.origPivot;
+  }
+
+  state.fractionList = Object.values(state.fractions).sort((a, b) => Number(a.code) - Number(b.code));
+}
+
+function populateFractionDropdown(filterText = '') {
+  const sel = document.getElementById('fracSelect');
+  const prev = state.activeCode;
+  const q = filterText.trim().toLowerCase();
+  sel.innerHTML = '<option value="">— Elegí una fracción —</option>';
+  for (const fr of state.fractionList) {
+    const label = `${fr.name} (${fr.lotIdxs.length} lotes)`;
+    if (q && !label.toLowerCase().includes(q) && !fr.code.includes(q)) continue;
+    const opt = document.createElement('option');
+    opt.value = fr.code;
+    opt.textContent = (isModified(fr.code) ? '● ' : '') + label;
+    sel.appendChild(opt);
+  }
+  if (prev && Array.from(sel.options).some(o => o.value === prev)) {
+    sel.value = prev;
+  }
+}
+
+// ============================================================================
+// RENDERING ACTIVE FRACTION & NEIGHBORS
+// ============================================================================
+function selectFraction(code, zoomTo = true) {
+  state.activeCode = code || null;
+  const hasActive = Boolean(state.activeCode && state.fractions[state.activeCode]);
+
+  document.getElementById('btnZoom').disabled = !hasActive;
+  document.getElementById('btnReset').disabled = !hasActive;
+  document.getElementById('rotSlider').disabled = !hasActive;
+  document.getElementById('btnCopyCoords').disabled = !hasActive;
+
+  if (!hasActive) {
+    grpActive.clearLayers();
+    grpGhost.clearLayers();
+    grpLabels.clearLayers();
+    grpPin.clearLayers();
+    grpNeighbors.clearLayers();
+    document.getElementById('lotCountLbl').textContent = '—';
+    updateStatsUI();
+    return;
+  }
+
+  const fr = state.fractions[code];
+  document.getElementById('lotCountLbl').textContent = `${fr.lotIdxs.length} lotes · ${fr.mzIdxs.length} mz`;
+  renderNeighbors();
+  renderGhost();
+  renderActive();
+  updateStatsUI();
+  updateHintBar();
+
+  if (zoomTo) {
+    zoomToActive();
+  }
+}
+
+function renderNeighbors() {
+  grpNeighbors.clearLayers();
+  if (!state.activeCode || !document.getElementById('chkOtherFracs').checked) return;
+  const curFr = state.fractions[state.activeCode];
+  if (!curFr || !curFr.origPivot) return;
+  const [px, py] = curFr.origPivot;
+
+  const combFeats = state.layers.combinado.origData.features;
+  for (const fr of state.fractionList) {
+    if (fr.code === state.activeCode || !fr.origPivot) continue;
+    // Only draw neighboring fractions within ~2.5 km so map stays instant
+    if (Math.hypot(fr.origPivot[0] - px, fr.origPivot[1] - py) > 0.025) continue;
+    const t = getTransform(fr.code);
+    for (const idx of fr.lotIdxs) {
+      const ft = combFeats[idx];
+      const coords = transformCoords(ft.geometry.coordinates, fr.origPivot, t.dx, t.dy, t.rot);
+      L.geoJSON({ type: 'Feature', geometry: { type: ft.geometry.type, coordinates: coords } }, {
+        style: { color: '#94a3b8', weight: 1, fillColor: '#64748b', fillOpacity: 0.25 },
+        interactive: false,
+      }).addTo(grpNeighbors);
+    }
+  }
+}
+
+function renderGhost() {
+  grpGhost.clearLayers();
+  if (!state.activeCode || !document.getElementById('chkGhost').checked) return;
+  const fr = state.fractions[state.activeCode];
+  const combFeats = state.layers.combinado.origData.features;
+  for (const idx of fr.lotIdxs) {
+    L.geoJSON(combFeats[idx], {
+      style: { color: '#ffffff', weight: 1, dashArray: '4,4', fillOpacity: 0 },
+      interactive: false,
+    }).addTo(grpGhost);
+  }
+}
+
+function renderActive() {
+  grpActive.clearLayers();
+  grpLabels.clearLayers();
+  grpPin.clearLayers();
+  if (!state.activeCode) return;
+
+  const fr = state.fractions[state.activeCode];
+  const t = getTransform(state.activeCode);
+  const showLotLabels = document.getElementById('chkLabels').checked;
+  const dragEnabled = document.getElementById('chkDrag').checked;
+  const combFeats = state.layers.combinado.origData.features;
+
+  // Draw perimeter (F_0 / FRACCION_0)
+  if (state.layers.perimetro) {
+    for (const idx of fr.perimIdxs) {
+      const ft = state.layers.perimetro.origData.features[idx];
+      const coords = transformCoords(ft.geometry.coordinates, fr.origPivot, t.dx, t.dy, t.rot);
+      L.geoJSON({ type: 'Feature', geometry: { type: ft.geometry.type, coordinates: coords } }, {
+        style: { color: '#facc15', weight: 2.5, fillOpacity: 0 },
+        interactive: false,
+      }).addTo(grpActive);
+    }
+  }
+
+  // Draw manzanas
+  if (state.layers.manzanas) {
+    for (const idx of fr.mzIdxs) {
+      const ft = state.layers.manzanas.origData.features[idx];
+      const coords = transformCoords(ft.geometry.coordinates, fr.origPivot, t.dx, t.dy, t.rot);
+      L.geoJSON({ type: 'Feature', geometry: { type: ft.geometry.type, coordinates: coords } }, {
+        style: { color: '#f87171', weight: 1.8, fillOpacity: 0 },
+        interactive: false,
+      }).addTo(grpActive);
+    }
+  }
+
+  // Draw lots
+  const lotGeoFeatures = [];
+  for (const idx of fr.lotIdxs) {
+    const ft = combFeats[idx];
+    const coords = transformCoords(ft.geometry.coordinates, fr.origPivot, t.dx, t.dy, t.rot);
+    const geom = { type: ft.geometry.type, coordinates: coords };
+    lotGeoFeatures.push({ type: 'Feature', properties: ft.properties, geometry: geom });
+
+    if (showLotLabels) {
+      const c = geomCentroid(geom);
+      if (c) {
+        const lNum = (ft.properties && ft.properties.Lote) || '';
+        L.marker([c[1], c[0]], {
+          interactive: false,
+          icon: L.divIcon({ className: 'lot-label', html: `<div>${lNum}</div>`, iconSize: [24, 14], iconAnchor: [12, 7] }),
+        }).addTo(grpLabels);
+      }
+    }
+  }
+
+  const lotsLayer = L.geoJSON({ type: 'FeatureCollection', features: lotGeoFeatures }, {
+    style: (ft) => ({
+      color: '#ffffff',
+      weight: 1,
+      fillColor: getColorByEstado(ft.properties && ft.properties.Estado),
+      fillOpacity: state.opacity,
+    }),
+    interactive: dragEnabled && state.moveMode === 'whole',
+  }).addTo(grpActive);
+
+  if (dragEnabled && state.moveMode === 'whole') {
+    lotsLayer.on('mousedown', startDrag);
+  }
+
+  // Draw Fraction Label Pin (FRACCION_5 / NOMBREFRACCION_6 / FRACCIONcopiar_4)
+  if (fr.origLabel) {
+    const movedBase = transformPoint(fr.origLabel, fr.origPivot, t.dx, t.dy, t.rot);
+    const pinPt = [
+      movedBase[0] + t.labelDx / mPerDegLon(movedBase[1]),
+      movedBase[1] + t.labelDy / M_PER_DEG_LAT,
+    ];
+    const pinMarker = L.marker([pinPt[1], pinPt[0]], {
+      draggable: dragEnabled && state.moveMode === 'label',
+      icon: L.divIcon({
+        className: '',
+        html: `<div class="frac-pin ${state.moveMode === 'label' ? 'label-mode' : ''}">${fr.name}</div>`,
+        iconSize: [0, 0],
+      }),
+    }).addTo(grpPin);
+
+    if (dragEnabled && state.moveMode === 'label') {
+      pinMarker.on('drag', (e) => {
+        const ll = e.target.getLatLng();
+        t.labelDx = (ll.lng - movedBase[0]) * mPerDegLon(movedBase[1]);
+        t.labelDy = (ll.lat - movedBase[1]) * M_PER_DEG_LAT;
+        updateStatsUI();
+      });
+      pinMarker.on('dragend', () => {
+        updateModifiedBadge();
+        populateFractionDropdown(document.getElementById('searchFrac').value);
+      });
+    }
+  }
+
+  document.getElementById('mapWrap').classList.toggle('drag-active', dragEnabled && state.moveMode === 'whole');
+}
+
+function zoomToActive() {
+  const b = L.latLngBounds([]);
+  grpActive.eachLayer(l => { if (l.getBounds) b.extend(l.getBounds()); });
+  if (b.isValid()) map.fitBounds(b.pad(0.25), { maxZoom: 19 });
+}
+
+// ============================================================================
+// DRAGGING WHOLE FRACTION ON MAP
+// ============================================================================
+function startDrag(e) {
+  if (!state.activeCode || state.moveMode !== 'whole' || !document.getElementById('chkDrag').checked) return;
+  L.DomEvent.stopPropagation(e);
+  L.DomEvent.preventDefault(e);
+  state.isDragging = true;
+  state.dragStartLatLng = e.latlng;
+  const t = getTransform(state.activeCode);
+  state.dragStartTransform = { dx: t.dx, dy: t.dy };
+  map.dragging.disable();
+  document.getElementById('mapWrap').classList.add('dragging');
+}
+
+map.on('mousemove', (e) => {
+  if (!state.isDragging || !state.activeCode) return;
+  const fr = state.fractions[state.activeCode];
+  const t = getTransform(state.activeCode);
+  const mLon = mPerDegLon(fr.origPivot[1]);
+  const dE = (e.latlng.lng - state.dragStartLatLng.lng) * mLon;
+  const dN = (e.latlng.lat - state.dragStartLatLng.lat) * M_PER_DEG_LAT;
+  t.dx = state.dragStartTransform.dx + dE;
+  t.dy = state.dragStartTransform.dy + dN;
+  renderActive();
+  updateStatsUI();
+});
+
+function endDrag() {
+  if (!state.isDragging) return;
+  state.isDragging = false;
+  map.dragging.enable();
+  document.getElementById('mapWrap').classList.remove('dragging');
+  updateModifiedBadge();
+  populateFractionDropdown(document.getElementById('searchFrac').value);
+}
+map.on('mouseup', endDrag);
+window.addEventListener('mouseup', endDrag);
+
+// ============================================================================
+// NUDGE, ROTATE, RESET
+// ============================================================================
+function setMoveMode(mode) {
+  state.moveMode = mode;
+  document.getElementById('modeWhole').classList.toggle('active', mode === 'whole');
+  document.getElementById('modeLabel').classList.toggle('active', mode === 'label');
+  renderActive();
+  updateHintBar();
+}
+
+function updateHintBar() {
+  const el = document.getElementById('hintBar');
+  if (!state.activeCode) {
+    el.innerHTML = 'Elegí una fracción en el panel izquierdo para comenzar.';
+    return;
+  }
+  if (state.moveMode === 'whole') {
+    el.innerHTML = '<b>Modo Fracción Completa:</b> arrastrá el polígono con el mouse o usá las flechas <b>↑ ↓ ← →</b> para mover lotes, manzanas y perímetro juntos.';
+  } else {
+    el.innerHTML = '<b>Modo Solo Etiqueta:</b> arrastrá el cartel naranja del nombre o usá <b>↑ ↓ ← →</b> para ubicar la etiqueta afuera de los lotes.';
+  }
+}
+
+function nudge(dirX, dirY, mult = 1) {
+  if (!state.activeCode) return;
+  const t = getTransform(state.activeCode);
+  const step = state.stepMeters * mult;
+  if (state.moveMode === 'whole') {
+    t.dx += dirX * step;
+    t.dy += dirY * step;
+  } else {
+    t.labelDx += dirX * step;
+    t.labelDy += dirY * step;
+  }
+  renderActive();
+  updateStatsUI();
+  updateModifiedBadge();
+  populateFractionDropdown(document.getElementById('searchFrac').value);
+}
+
+function setRot(deg) {
+  if (!state.activeCode) return;
+  const t = getTransform(state.activeCode);
+  t.rot = Number(deg);
+  document.getElementById('rotSlider').value = Math.max(-25, Math.min(25, t.rot));
+  renderActive();
+  updateStatsUI();
+  updateModifiedBadge();
+  populateFractionDropdown(document.getElementById('searchFrac').value);
+}
+
+function nudgeRot(delta) {
+  if (!state.activeCode) return;
+  const t = getTransform(state.activeCode);
+  setRot(Number((t.rot + delta).toFixed(2)));
+}
+
+function resetActive() {
+  if (!state.activeCode) return;
+  state.transforms[state.activeCode] = { dx: 0, dy: 0, rot: 0, labelDx: 0, labelDy: 0 };
+  document.getElementById('rotSlider').value = 0;
+  renderActive();
+  updateStatsUI();
+  updateModifiedBadge();
+  populateFractionDropdown(document.getElementById('searchFrac').value);
+  showToast(`Fracción ${state.activeCode} restablecida a su posición original.`);
+}
+
+function updateStatsUI() {
+  if (!state.activeCode) {
+    document.getElementById('stDx').textContent = '0.00 m';
+    document.getElementById('stDy').textContent = '0.00 m';
+    document.getElementById('stRot').textContent = '0.00°';
+    document.getElementById('stPin').textContent = '—';
+    document.getElementById('rotLbl').textContent = '0.00°';
+    return;
+  }
+  const fr = state.fractions[state.activeCode];
+  const t = getTransform(state.activeCode);
+  document.getElementById('stDx').textContent = `${t.dx >= 0 ? '+' : ''}${t.dx.toFixed(2)} m`;
+  document.getElementById('stDy').textContent = `${t.dy >= 0 ? '+' : ''}${t.dy.toFixed(2)} m`;
+  document.getElementById('stRot').textContent = `${t.rot >= 0 ? '+' : ''}${t.rot.toFixed(2)}°`;
+  document.getElementById('rotLbl').textContent = `${t.rot >= 0 ? '+' : ''}${t.rot.toFixed(2)}°`;
+  document.getElementById('rotSlider').value = Math.max(-25, Math.min(25, t.rot));
+
+  if (fr.origLabel) {
+    const base = transformPoint(fr.origLabel, fr.origPivot, t.dx, t.dy, t.rot);
+    const pinLon = base[0] + t.labelDx / mPerDegLon(base[1]);
+    const pinLat = base[1] + t.labelDy / M_PER_DEG_LAT;
+    document.getElementById('stPin').textContent = `${pinLat.toFixed(5)}, ${pinLon.toFixed(5)}`;
+  }
+}
+
+function getModifiedCodes() {
+  return Object.keys(state.transforms).filter(code => isModified(code));
+}
+
+function updateModifiedBadge() {
+  const mods = getModifiedCodes();
+  const b = document.getElementById('modBadge');
+  b.style.display = mods.length ? 'inline-block' : 'none';
+  b.textContent = `${mods.length} modificada${mods.length === 1 ? '' : 's'}`;
+  document.getElementById('btnDownloadPy').disabled = mods.length === 0;
+  document.getElementById('btnDownloadJs').disabled = mods.length === 0;
+}
+
+// ============================================================================
+// EXPORTING UPDATED .JS FILES & APPLY PYTHON SCRIPT
+// ============================================================================
+function buildUpdatedLayerData() {
+  const modCodes = getModifiedCodes();
+  const updated = {}; // role -> { filename, text }
+
+  for (const [role, layer] of Object.entries(state.layers)) {
+    let touched = false;
+    const dataCopy = structuredClone(layer.origData);
+
+    for (const code of modCodes) {
+      const fr = state.fractions[code];
+      const t = getTransform(code);
+      const isLabelLayer = (role === 'fraccion_pt' || role === 'nombre_pt' || role === 'copiar_pt');
+      const idxMap = {
+        combinado: fr.lotIdxs,
+        manzanas: fr.mzIdxs,
+        perimetro: fr.perimIdxs,
+        fraccion_pt: fr.f5Idxs,
+        nombre_pt: fr.n6Idxs,
+        copiar_pt: fr.c4Idxs,
+      };
+      const idxs = idxMap[role] || [];
+      for (const i of idxs) {
+        const ft = dataCopy.features[i];
+        if (!ft || !ft.geometry || !ft.geometry.coordinates) continue;
+        if (isLabelLayer) {
+          const moved = transformPoint(ft.geometry.coordinates, fr.origPivot, t.dx, t.dy, t.rot);
+          ft.geometry.coordinates = [
+            Number((moved[0] + t.labelDx / mPerDegLon(moved[1])).toFixed(15)),
+            Number((moved[1] + t.labelDy / M_PER_DEG_LAT).toFixed(15)),
+          ];
+        } else {
+          ft.geometry.coordinates = transformCoords(ft.geometry.coordinates, fr.origPivot, t.dx, t.dy, t.rot);
+        }
+        touched = true;
+      }
+    }
+
+    if (touched) {
+      const jsonStr = JSON.stringify(dataCopy, null, 2);
+      updated[role] = {
+        filename: layer.filename,
+        text: `${layer.prefix}${jsonStr}${layer.suffix}`,
+      };
+    }
+  }
+  return updated;
+}
+
+function triggerDownload(filename, text, mime = 'text/plain;charset=utf-8') {
+  const blob = new Blob([text], { type: mime });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  setTimeout(() => URL.revokeObjectURL(url), 1500);
+}
+
+function downloadUpdatedJsFiles() {
+  const updated = buildUpdatedLayerData();
+  const list = Object.values(updated);
+  if (!list.length) {
+    showToast('No hay cambios pendientes para descargar.', true);
+    return;
+  }
+  list.forEach((item, idx) => {
+    setTimeout(() => triggerDownload(item.filename, item.text, 'application/javascript;charset=utf-8'), idx * 350);
+  });
+  showToast(`Descargando ${list.length} archivo(s) .js actualizados. Reemplazalos dentro de layers/`);
+}
+
+function downloadApplyPython() {
+  const modCodes = getModifiedCodes();
+  if (!modCodes.length) return;
+
+  const payload = modCodes.map(code => {
+    const fr = state.fractions[code];
+    const t = getTransform(code);
+    return {
+      codigo: code,
+      nombre: fr.name,
+      pivot: fr.origPivot,
+      dx_m: Number(t.dx.toFixed(4)),
+      dy_m: Number(t.dy.toFixed(4)),
+      rot_deg: Number(t.rot.toFixed(4)),
+      label_dx_m: Number(t.labelDx.toFixed(4)),
+      label_dy_m: Number(t.labelDy.toFixed(4)),
+      lot_idxs: fr.lotIdxs,
+      mz_idxs: fr.mzIdxs,
+      perim_idxs: fr.perimIdxs,
+      f5_idxs: fr.f5Idxs,
+      n6_idxs: fr.n6Idxs,
+      c4_idxs: fr.c4Idxs,
+    };
+  });
+
+  const layerFilenames = {};
+  for (const [role, layer] of Object.entries(state.layers)) {
+    layerFilenames[role] = layer.filename;
+  }
+
+  const pyCode = `#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+Script generado automáticamente por el Ajustador Visual de Fracciones.
+Colocar en la carpeta raíz del repositorio (junto a index.html y layers/) y ejecutar:
+    python aplicar_ajuste.py
+Crea copias de respaldo .bak antes de modificar cualquier archivo.
+"""
+
+import json
+import math
+import os
+import re
+import shutil
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent
+LAYERS_DIR = BASE_DIR / "layers"
+M_PER_DEG_LAT = 110780.0
+
+LAYER_FILES = ${JSON.stringify(layerFilenames, null, 2)}
+
+AJUSTES = ${JSON.stringify(payload, null, 2)}
+
+JS_KEYS = (
+    "type", "name", "crs", "properties", "features", "geometry", "coordinates",
+    "id", "ID", "F", "NAME", "FRACCION", "DISTRITO", "DEPARTAMENTO",
+)
+KEY_RE = re.compile(r'([{,]\\s*)(' + "|".join(JS_KEYS) + r')(\\s*:)')
+
+
+def leer_js_geojson(ruta: Path):
+    texto = ruta.read_text(encoding="utf-8")
+    i_ini = texto.find("{")
+    i_fin = texto.rfind("}")
+    prefijo = texto[:i_ini]
+    sufijo = texto[i_fin + 1:]
+    cuerpo = texto[i_ini:i_fin + 1].replace("\u00a0", " ")
+    try:
+        data = json.loads(cuerpo)
+    except json.JSONDecodeError:
+        cuerpo_json = re.sub(r",\\s*([}\\]])", r"\\1", cuerpo)
+        cuerpo_json = KEY_RE.sub(r'\\1"\\2"\\3', cuerpo_json)
+        data = json.loads(cuerpo_json)
+    return prefijo, data, sufijo
+
+
+def guardar_js_geojson(ruta: Path, prefijo: str, data: dict, sufijo: str):
+    bak = ruta.with_suffix(".js.bak")
+    if not bak.exists():
+        shutil.copy2(ruta, bak)
+    nuevo = prefijo + json.dumps(data, indent=2, ensure_ascii=False) + sufijo
+    tmp = ruta.with_suffix(".js.tmp")
+    tmp.write_text(nuevo, encoding="utf-8")
+    os.replace(tmp, ruta)
+
+
+def m_per_deg_lon(lat: float) -> float:
+    return 111320.0 * math.cos(math.radians(lat))
+
+
+def transformar_punto(pt, pivot, dx_m, dy_m, rot_deg):
+    lon0, lat0 = pivot
+    m_lon = m_per_deg_lon(lat0)
+    x = (pt[0] - lon0) * m_lon
+    y = (pt[1] - lat0) * M_PER_DEG_LAT
+    rad = math.radians(-rot_deg)
+    c, s = math.cos(rad), math.sin(rad)
+    xr = x * c - y * s
+    yr = x * s + y * c
+    return [
+        round(lon0 + (xr + dx_m) / m_lon, 15),
+        round(lat0 + (yr + dy_m) / M_PER_DEG_LAT, 15),
+    ]
+
+
+def transformar_coords(coords, pivot, dx_m, dy_m, rot_deg):
+    if not coords:
+        return coords
+    if isinstance(coords[0], (int, float)):
+        return transformar_punto(coords, pivot, dx_m, dy_m, rot_deg)
+    return [transformar_coords(c, pivot, dx_m, dy_m, rot_deg) for c in coords]
+
+
+def resolver_archivo(nombre: str):
+    directo = LAYERS_DIR / nombre
+    if directo.exists():
+        return directo
+    for p in LAYERS_DIR.iterdir():
+        if p.is_file() and p.name.lower() == nombre.lower():
+            return p
+    return None
+
+
+def main():
+    if not LAYERS_DIR.exists():
+        print(f"[ERROR] No se encontró la carpeta layers/ en {BASE_DIR}")
+        return
+
+    role_to_key = {
+        "combinado": "lot_idxs",
+        "manzanas": "mz_idxs",
+        "perimetro": "perim_idxs",
+        "fraccion_pt": "f5_idxs",
+        "nombre_pt": "n6_idxs",
+        "copiar_pt": "c4_idxs",
+    }
+
+    for role, filename in LAYER_FILES.items():
+        ruta = resolver_archivo(filename)
+        if ruta is None:
+            print(f"[AVISO] No se encontró layers/{filename}")
+            continue
+        pref, data, suf = leer_js_geojson(ruta)
+        feats = data.get("features", [])
+        is_label = role in ("fraccion_pt", "nombre_pt", "copiar_pt")
+        movidos = 0
+
+        for aj in AJUSTES:
+            for idx in aj.get(role_to_key[role], []):
+                if idx >= len(feats):
+                    continue
+                geom = feats[idx].get("geometry")
+                if not geom or not geom.get("coordinates"):
+                    continue
+                if is_label:
+                    moved = transformar_punto(geom["coordinates"], aj["pivot"], aj["dx_m"], aj["dy_m"], aj["rot_deg"])
+                    geom["coordinates"] = [
+                        round(moved[0] + aj["label_dx_m"] / m_per_deg_lon(moved[1]), 15),
+                        round(moved[1] + aj["label_dy_m"] / M_PER_DEG_LAT, 15),
+                    ]
+                else:
+                    geom["coordinates"] = transformar_coords(geom["coordinates"], aj["pivot"], aj["dx_m"], aj["dy_m"], aj["rot_deg"])
+                movidos += 1
+
+        if movidos:
+            guardar_js_geojson(ruta, pref, data, suf)
+            print(f"[OK] {ruta.name}: {movidos} elemento(s) ajustado(s).")
+
+    print("\\n¡Listo! Recargá index.html (Ctrl + F5) y verificá el resultado.")
+
+
+if __name__ == "__main__":
+    main()
+`;
+
+  triggerDownload('aplicar_ajuste.py', pyCode, 'text/x-python;charset=utf-8');
+  showToast('Descargado aplicar_ajuste.py — ejecutalo en la raíz del repositorio.');
+}
+
+function copyCurrentCoords() {
+  if (!state.activeCode) return;
+  const fr = state.fractions[state.activeCode];
+  const t = getTransform(state.activeCode);
+  const base = transformPoint(fr.origLabel, fr.origPivot, t.dx, t.dy, t.rot);
+  const pinLon = Number((base[0] + t.labelDx / mPerDegLon(base[1])).toFixed(15));
+  const pinLat = Number((base[1] + t.labelDy / M_PER_DEG_LAT).toFixed(15));
+  const txt = `Fracción ${fr.code} (${fr.name}) | dEste=${t.dx.toFixed(2)}m, dNorte=${t.dy.toFixed(2)}m, Rot=${t.rot.toFixed(2)}° | Pin: [${pinLon}, ${pinLat}]`;
+  navigator.clipboard.writeText(txt).then(() => showToast('Copiado al portapapeles!'));
+}
+
+// ============================================================================
+// EVENT LISTENERS
+// ============================================================================
+document.getElementById('dirInput').addEventListener('change', (e) => loadFileList(e.target.files));
+document.getElementById('filesInput').addEventListener('change', (e) => loadFileList(e.target.files));
+
+const dz = document.getElementById('dropzone');
+dz.addEventListener('dragover', (e) => { e.preventDefault(); dz.classList.add('dragover'); });
+dz.addEventListener('dragleave', () => dz.classList.remove('dragover'));
+dz.addEventListener('drop', (e) => {
+  e.preventDefault();
+  dz.classList.remove('dragover');
+  if (e.dataTransfer.files && e.dataTransfer.files.length) loadFileList(e.dataTransfer.files);
+});
+
+document.getElementById('searchFrac').addEventListener('input', (e) => populateFractionDropdown(e.target.value));
+document.getElementById('fracSelect').addEventListener('change', (e) => selectFraction(e.target.value, true));
+document.getElementById('btnZoom').addEventListener('click', zoomToActive);
+document.getElementById('btnReset').addEventListener('click', resetActive);
+document.getElementById('btnDownloadJs').addEventListener('click', downloadUpdatedJsFiles);
+document.getElementById('btnDownloadPy').addEventListener('click', downloadApplyPython);
+document.getElementById('btnCopyCoords').addEventListener('click', copyCurrentCoords);
+
+document.getElementById('rotSlider').addEventListener('input', (e) => setRot(parseFloat(e.target.value)));
+document.getElementById('opacSlider').addEventListener('input', (e) => {
+  state.opacity = parseInt(e.target.value, 10) / 100;
+  document.getElementById('opacLbl').textContent = e.target.value + '%';
+  renderActive();
+});
+
+document.getElementById('chkDrag').addEventListener('change', renderActive);
+document.getElementById('chkGhost').addEventListener('change', renderGhost);
+document.getElementById('chkLabels').addEventListener('change', renderActive);
+document.getElementById('chkOtherFracs').addEventListener('change', renderNeighbors);
+
+document.querySelectorAll('#stepPills .pill').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('#stepPills .pill').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    state.stepMeters = parseFloat(btn.dataset.step);
+    document.getElementById('dpadCenter').textContent = state.stepMeters + 'm';
+  });
+});
+
+document.querySelectorAll('#basemapBtns button').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('#basemapBtns button').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    map.removeLayer(currentBasemap);
+    currentBasemap = basemaps[btn.dataset.bm].addTo(map);
+  });
+});
+
+// Keyboard nudging (Arrow keys)
+window.addEventListener('keydown', (e) => {
+  if (!state.activeCode) return;
+  const tag = (e.target && e.target.tagName) || '';
+  if (tag === 'INPUT' || tag === 'SELECT' || tag === 'TEXTAREA') return;
+  const mult = e.shiftKey ? 5 : (e.altKey ? 0.2 : 1);
+  if (e.key === 'ArrowUp') { e.preventDefault(); nudge(0, 1, mult); }
+  else if (e.key === 'ArrowDown') { e.preventDefault(); nudge(0, -1, mult); }
+  else if (e.key === 'ArrowLeft') { e.preventDefault(); nudge(-1, 0, mult); }
+  else if (e.key === 'ArrowRight') { e.preventDefault(); nudge(1, 0, mult); }
+});
+
+// Attempt automatic local load if opened inside the repo root
+tryAutoLoadFromLocal();
+</script>
+</body>
+</html>

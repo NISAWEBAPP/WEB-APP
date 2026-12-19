@@ -123,8 +123,8 @@ var json_fraccion_5 = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -57.30780002727576,
-          -25.101462348917952
+          -57.30775847437918,
+          -25.101413044891956
         ]
       }
     },
@@ -1608,12 +1608,11 @@ var json_fraccion_5 = {
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -56.866703190000000,
-          -25.541356450000000
+          -56.86670319,
+          -25.54135645
         ]
       }
-    }
-    ,
+    },
     {
       "type": "Feature",
       "properties": {
@@ -1644,5 +1643,5 @@ var json_fraccion_5 = {
         ]
       }
     }
-     ]
+  ]
 };
