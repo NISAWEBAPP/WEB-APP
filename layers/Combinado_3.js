@@ -281662,7 +281662,7 @@ var json_Combinado_3 = {
     "Lote": "11",
     "Superficie": "360.0700",
     "Lados": null,
-    "Estado": "Libre (R)",
+    "Estado": "Vendido",
     "Cuota": "380.000 Gs.",
     "Total": "49.400.000 Gs.",
     "Descuento": "50%",
